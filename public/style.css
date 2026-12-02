@@ -46,6 +46,7 @@ body {
     font-size: clamp(2rem, 6vw, 3.5rem);
     margin: 0.2em 0;
     text-wrap: balance;
+    text-align: center;
     text-shadow:
         calc(var(--neglect) * 3px) 0 rgba(255, 60, 60, 0.55),
         calc(var(--neglect) * -3px) 0 rgba(60, 200, 255, 0.55);
@@ -93,37 +94,97 @@ h3 {
     text-wrap: pretty;
 }
 
-/* ---------- quote under the intro: flickers and glitches like the title ---------- */
+/* ---------- quote under the intro: switches language at title glitches ---------- */
 .quote {
-    margin: 2.5rem 0 0;
-    padding: 0;
+    display: grid;
+    grid-template-areas:
+        "quote"
+        "attribution";
+    margin: 0;
+    padding: 1.25rem 0;
+    text-align: center;
 }
 
 .quote p {
+    grid-area: quote;
     margin: 0 0 0.6rem;
+    font-size: clamp(1.4rem, 3.6vw, 2.2rem);
+    line-height: 1.25;
     font-weight: 400;
     text-wrap: balance;
+    white-space: nowrap;
+    visibility: hidden;
     text-shadow:
         calc(var(--neglect) * 3px) 0 rgba(255, 60, 60, 0.55),
         calc(var(--neglect) * -3px) 0 rgba(60, 200, 255, 0.55);
     animation:
-        jitter calc(7s - var(--neglect) * 5s) steps(1) infinite,
-        flicker 5s linear infinite;
+        quote-toggle-es calc(14s - var(--neglect) * 10s) steps(1) infinite,
+        quote-glitch calc(7s - var(--neglect) * 5s) steps(1) infinite;
 }
 
 .quote .es {
-    font-size: clamp(1.4rem, 3.6vw, 2.2rem);
-    line-height: 1.25;
-    animation-delay: -2s, -1s;
+    visibility: visible;
 }
 
 .quote .en {
-    font-size: clamp(1rem, 2.2vw, 1.3rem);
-    color: #c9c7bd;
-    animation-delay: -4s, -3s;
+    animation-name: quote-toggle-en, quote-glitch;
+}
+
+/* Two title-jitter cycles per toggle keep each language until the next glitch. */
+@keyframes quote-toggle-es {
+    0%,
+    45% {
+        visibility: visible;
+    }
+
+    46%,
+    95% {
+        visibility: hidden;
+    }
+
+    96%,
+    100% {
+        visibility: visible;
+    }
+}
+
+@keyframes quote-toggle-en {
+    0%,
+    45% {
+        visibility: hidden;
+    }
+
+    46%,
+    95% {
+        visibility: visible;
+    }
+
+    96%,
+    100% {
+        visibility: hidden;
+    }
+}
+
+@keyframes quote-glitch {
+    0%,
+    90%,
+    100% {
+        transform: none;
+    }
+
+    92% {
+        transform: translateX(4px);
+        text-shadow: -4px 0 rgba(255, 60, 60, 0.8), 4px 0 rgba(60, 200, 255, 0.8);
+    }
+
+    95% {
+        transform: translateX(-4px);
+        text-shadow: 4px 0 rgba(255, 60, 60, 0.8), -4px 0 rgba(60, 200, 255, 0.8);
+    }
 }
 
 .quote .attrib {
+    grid-area: attribution;
     margin-top: 1rem;
     font-family: var(--mono);
     font-size: 0.72rem;
@@ -570,6 +631,12 @@ h3 {
     .facts {
         grid-template-columns: 1fr;
         gap: 1rem;
+    }
+}
+
+@media (max-width: 1050px) {
+    .quote p {
+        white-space: normal;
     }
 }
 
