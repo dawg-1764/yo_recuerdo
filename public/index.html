@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>yo_recuerdo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="scan" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <p class="eyebrow">Archive &middot; Guatemala &middot; 1960&ndash;1996</p>
+    <h1>yo_recuerdo</h1>
+    <p class="lede">
+      The Guatemalan internal armed conflict (1960–1996) was one of the longest and most violent in Latin American
+      history. During this period, the army (backed by foreign powers like the US) waged a counterinsurgency campaign
+      against leftist guerrillas, yet in their excuse to hunt them down they carried out a genocidal rampage against
+      indigenous communities. This archive presents case files for 626 massacres, drawn from the REMHI database, the CEH
+      report, and Inter-American Court judgments.
+    </p>
+
+    <blockquote class="quote">
+      <p class="es" lang="es">Un pueblo que olvida su historia está condenado a repetirla</p>
+      <footer class="attrib">George Santayana</footer>
+    </blockquote>
+
+  </header>
+
+  <section class="ledger" aria-label="Archive status" aria-live="polite">
+    <div><span id="n-total">&ndash;</span><small>case files</small></div>
+    <div><span id="n-bright">&ndash;</span><small>attended</small></div>
+    <div><span id="n-fading">&ndash;</span><small>fading</small></div>
+    <div><span id="n-floor">&ndash;</span><small>at minimum</small></div>
+    <div><span id="n-neglect">&ndash;</span><small>neglect</small></div>
+  </section>
+
+  <main>
+    <ul id="index" class="index"></ul>
+  </main>
+
+  <dialog id="panel" class="panel" aria-labelledby="p-title">
+    <form method="dialog" class="panel-close">
+      <button aria-label="Close case file">Close</button>
+    </form>
+
+    <header class="case-head">
+      <p class="code" id="p-code"></p>
+      <h2 id="p-title"></h2>
+      <p class="where" id="p-where"></p>
+      <dl class="facts">
+        <div>
+          <dt>Date</dt>
+          <dd id="p-date"></dd>
+        </div>
+        <div>
+          <dt>Victims</dt>
+          <dd id="p-victims"></dd>
+        </div>
+      </dl>
+    </header>
+
+    <section class="sec" id="sec-summary">
+      <h3>What happened</h3>
+      <p id="p-summary" class="summary"></p>
+      <p class="small"><a id="p-summary-link" target="_blank" rel="noopener" hidden></a></p>
+    </section>
+
+    <section class="sec" id="sec-names" hidden>
+      <h3>Remembered by name</h3>
+      <ul id="p-names" class="names"></ul>
+    </section>
+
+    <section class="sec" id="sec-slots" hidden>
+      <h3>Not named in this file</h3>
+      <div id="p-slots" class="slots" aria-hidden="true"></div>
+      <p class="small" id="p-slots-text"></p>
+    </section>
+
+    <section class="sec" id="sec-context" hidden>
+      <h3>Context</h3>
+      <p class="small body" id="p-context"></p>
+    </section>
+
+    <section class="sec" id="sec-after" hidden>
+      <h3>Afterwards</h3>
+      <p class="small body" id="p-after"></p>
+    </section>
+
+    <section class="sec" id="sec-sources" hidden>
+      <h3>Sources</h3>
+      <ul id="p-sources" class="small plain"></ul>
+    </section>
+
+    <section class="sec" id="sec-notes" hidden>
+      <h3>Notes</h3>
+      <ul id="p-notes" class="small notes"></ul>
+    </section>
+
+    <div class="dwell-wrap">
+      <div class="dwell" id="dwell"></div>
+      <p class="small" id="dwell-text">Stay with this file for a few seconds and it counts as a visit.</p>
+    </div>
+  </dialog>
+
+  <footer class="methods">
+    <h3>Methods</h3>
+    <p>
+      Case files draw on the <a href="https://remhi.org.gt/bd/buscar_masacre.php" target="_blank" rel="noopener">REMHI
+        database</a> (ODHAG, 1998),
+      the <a href="https://ciidhguatemala.org/memoria-historica-2/" target="_blank" rel="noopener">CEH report</a> (1999)
+      and
+      <a href="https://www.corteidh.or.cr/" target="_blank" rel="noopener">Inter-American Court</a> judgments. Each file
+      names the source of its figures and
+      notes where sources disagree. Opacity is computed from the time since a file
+      was last attended to. It never falls below 15%.
+    </p>
+  </footer>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

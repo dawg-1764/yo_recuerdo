@@ -1,0 +1,2635 @@
+[
+    {
+        "id": "m-001",
+        "code": "M-001",
+        "title": "Panzós",
+        "place": {
+            "departamento": "Alta Verapaz",
+            "municipio": "Panzós",
+            "community": "Town park (centro del pueblo)"
+        },
+        "date": {
+            "year": 1978,
+            "month": 5,
+            "day": 29,
+            "precision": "day"
+        },
+        "victims": {
+            "total": 53,
+            "named": 9,
+            "unnamed": null,
+            "basis": "CEH finding"
+        },
+        "names": [
+            {
+                "label": "María Choc Chub, b. 1949",
+                "remhiName": "CHOC CHUB, MARIA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Norberto Chuc Choc, b. 1953",
+                "remhiName": "CHUC CHOC, NORBERTO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Francisco Coc",
+                "remhiName": "COC, FRANCISCO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Tomás Coc Caal, b. 1925",
+                "remhiName": "COC CAAL, TOMAS",
+                "via": "REMHI"
+            },
+            {
+                "label": "Sabino Cuz Coc, b. 1909",
+                "remhiName": "CUZ COC, SABINO",
+                "via": "REMHI"
+            },
+            {
+                "label": "José Maquin Choj, b. 1958",
+                "remhiName": "MAQUIN CHOJ, JOSE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Pablo Rax",
+                "remhiName": "RAX, PABLO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Antonio Sub, b. 1950",
+                "remhiName": "SUB, ANTONIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Adelina Caal Caal (Mamá Maquín)*",
+                "remhiName": null,
+                "via": "CEH"
+            }
+        ],
+        "summary": "Residents of Panzós villages were summoned to a demonstration over land disputes with estate owners. In the town park, soldiers positioned on the municipal building's roof asked people for their papers, spoke briefly with the leaders, and then opened fire on the crowd.",
+        "source": {
+            "name": "REMHI",
+            "ref": "Masacre #18 (12 testimonies)",
+            "url": "https://www.remhi.org.gt/bd/ver_masacre2.php?cual=18",
+            "retrievedAt": "2026-11-24",
+            "testimonies": [
+                1533,
+                1628,
+                1661,
+                5922,
+                7907,
+                9728,
+                10552,
+                10553,
+                10557,
+                10566,
+                10718,
+                10721
+            ]
+        },
+        "notes": [
+            "Total: The CEH concluded that the army executed 53 people and wounded 47. Other accounts range from 37 to 160. The true toll is not established.",
+            "Date: REMHI testimonies give 29 May (six) or 25 May (two). Most sources and the CEH use 29 May.",
+            "Names: Taken from REMHI's record of this massacre. Spelling follows REMHI. *Adelina Caal Caal, known as Mamá Maquín, is not in that record; she appears in the CEH's list of those executed.",
+            "Responsibility: Testimonies name the army, military commissioners and 'death squads'. Individuals named only in testimony are not reproduced here."
+        ],
+        "research": {
+            "context": "Since the late nineteenth century, Q'eqchi' peasants in the Panzós region had lost land they farmed communally without legal title. The people who came to the plaza were from communities including Cahaboncito and Semococh, and were pressing land claims. One account says the mayor had already called in an army unit.",
+            "aftermath": "At a 1998 reburial in Panzós, survivor María Maquín spoke publicly about the massacre, breaking a silence that had held in the town since 1978. The anniversary is marked each year: in 2012 about 800 people took part, with a minute of silence at noon. In 2015 Rigoberta Menchú noted 37 years without justice.",
+            "references": [
+                {
+                    "label": "CEH, Guatemala: Memoria del Silencio, illustrative case 9 (Panzós)",
+                    "url": "https://www.plazapublica.com.gt/sites/default/files/tomo_6_y_7_anexo_i_casos_ilustrativos_1.pdf#page=13"
+                },
+                {
+                    "label": "La Hora: CEH estimate and account of the massacre",
+                    "url": "https://lahora.gt/?p=328421"
+                },
+                {
+                    "label": "Harvard ReVista: Reading 'La Masacre de Panzós' in Panzós (Victoria Sanford)",
+                    "url": "https://revista.drclas.harvard.edu/reading-la-masacre-de-panzos-in-panzos/page/2"
+                },
+                {
+                    "label": "PRI/The World: Guatemalan survivors reveal their history",
+                    "url": "https://www.pri.org/stories/2016/08/02/guatemalan-survivors-revel-their-history"
+                },
+                {
+                    "label": "Prensa Libre: commemoration in Panzós, 2012",
+                    "url": "https://www.prensalibre.com/?p=345694"
+                },
+                {
+                    "label": "Tico Times: Menchú on impunity, 2015",
+                    "url": "https://ticotimes.net/2015/05/30/guatemalas-rigoberta-menchu-laments-impunity-for-massacre-perpetrated-37-years-ago"
+                },
+                {
+                    "label": "Estudios Centroamericanos, 1978: communiqués on Panzós",
+                    "url": "https://revistas.uca.edu.sv/index.php/eca/article/download/9345/9685/23802"
+                }
+            ]
+        }
+    },
+    {
+        "id": "m-002",
+        "code": "M-002",
+        "title": "Río Negro (Pacoxom)",
+        "place": {
+            "departamento": "Baja Verapaz",
+            "municipio": "Rabinal",
+            "community": "Río Negro, Cerro Pacoxom"
+        },
+        "date": {
+            "year": 1982,
+            "month": 3,
+            "day": 13,
+            "precision": "day"
+        },
+        "victims": {
+            "total": 177,
+            "named": 45,
+            "unnamed": null,
+            "basis": "CEH estimate"
+        },
+        "names": [
+            {
+                "label": "Gregoria Alvarado Gonzalez, b. 1963",
+                "remhiName": "ALVARADO GONZALEZ, GREGORIA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Silveria Alvarado Iboy, b. 1967",
+                "remhiName": "ALVARADO IBOY, SILVERIA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Juan Burrero",
+                "remhiName": "BURRERO, JUAN",
+                "via": "REMHI"
+            },
+            {
+                "label": "Tranquilino Burrero",
+                "remhiName": "BURRERO, TRANQUILINO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Jabier Chen Chen, b. 1980",
+                "remhiName": "CHEN CHEN, JABIER",
+                "via": "REMHI"
+            },
+            {
+                "label": "Margarita Chen Chen",
+                "remhiName": "CHEN CHEN, MARGARITA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Arnulfo Chen Osorio",
+                "remhiName": "CHEN OSORIO, ARNULFO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Bernarda Chen Osorio, b. 1959",
+                "remhiName": "CHEN OSORIO, BERNARDA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Cleotilde Chen Osorio",
+                "remhiName": "CHEN OSORIO, CLEOTILDE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Dolores Chen Osorio",
+                "remhiName": "CHEN OSORIO, DOLORES",
+                "via": "REMHI"
+            },
+            {
+                "label": "Ignacio Chen Osorio",
+                "remhiName": "CHEN OSORIO, IGNACIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Marta Julia Chen Osorio, b. 1955",
+                "remhiName": "CHEN OSORIO, MARTA JULIA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Víctor Chen Osorio",
+                "remhiName": "CHEN OSORIO, VICTOR",
+                "via": "REMHI"
+            },
+            {
+                "label": "Nicolás Chen Sanchez",
+                "remhiName": "CHEN SANCHEZ, NICOLAS",
+                "via": "REMHI"
+            },
+            {
+                "label": "Margarita Chen Uscap, b. 1965",
+                "remhiName": "CHEN USCAP, MARGARITA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Feliza Gonzalez",
+                "remhiName": "GONZALEZ, FELIZA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Pedro Iboy",
+                "remhiName": "IBOY, PEDRO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Vicenta Iboy, b. 1964",
+                "remhiName": "IBOY, VICENTA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Paulina Iboy Sanchez",
+                "remhiName": "IBOY SANCHEZ, PAULINA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Pedro Lajuj",
+                "remhiName": "LAJUJ, PEDRO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Felipe Lajuj Chen",
+                "remhiName": "LAJUJ CHEN, FELIPE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Tomasa Lopez Ixpata, b. 1964",
+                "remhiName": "LOPEZ IXPATA, TOMASA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Martina Osorio",
+                "remhiName": "OSORIO, MARTINA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Lorenzo Osorio Chen",
+                "remhiName": "OSORIO CHEN, LORENZO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Andrés Osorio Sanchez",
+                "remhiName": "OSORIO SANCHEZ, ANDRES",
+                "via": "REMHI"
+            },
+            {
+                "label": "Luisa Osorio Sanchez, b. 1958",
+                "remhiName": "OSORIO SANCHEZ, LUISA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Magdalena Osorio Sanchez",
+                "remhiName": "OSORIO SANCHEZ, MAGDALENA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Justa Osorio Sic, b. 1964",
+                "remhiName": "OSORIO SIC, JUSTA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Nasaria Sanchez, b. 1943",
+                "remhiName": "SANCHEZ, NASARIA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Florinda Sanchez Chen, b. 1981",
+                "remhiName": "SANCHEZ CHEN, FLORINDA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Francisco Sanchez Lopez, b. 1981",
+                "remhiName": "SANCHEZ LOPEZ, FRANCISCO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Santos Sanchez Lopez, b. 1979",
+                "remhiName": "SANCHEZ LOPEZ, SANTOS",
+                "via": "REMHI"
+            },
+            {
+                "label": "Agustín Sanchez Osorio",
+                "remhiName": "SANCHEZ OSORIO, AGUSTIN",
+                "via": "REMHI"
+            },
+            {
+                "label": "Laureano Tecu",
+                "remhiName": "TECU, LAUREANO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Estefanía Tecu Leon, b. 1974",
+                "remhiName": "TECU LEON, ESTEFANIA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Jesús Tecu Leon, b. 1973",
+                "remhiName": "TECU LEON, JESUS",
+                "via": "REMHI"
+            },
+            {
+                "label": "Nazaria Tum",
+                "remhiName": "TUM, NAZARIA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Demecia",
+                "remhiName": "(sin especificar), DEMECIA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Dominga",
+                "remhiName": "(sin especificar), DOMINGA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Fermín",
+                "remhiName": "(sin especificar), FERMIN",
+                "via": "REMHI"
+            },
+            {
+                "label": "Guillerma",
+                "remhiName": "(sin especificar), GUILLERMA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Juana",
+                "remhiName": "(sin especificar), JUANA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Narciza",
+                "remhiName": "(sin especificar), NARCIZA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Patronicinio",
+                "remhiName": "(sin especificar), PATRONICINIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Paula",
+                "remhiName": "(sin especificar), PAULA",
+                "via": "REMHI"
+            }
+        ],
+        "summary": "REMHI testimonies describe soldiers and civil patrollers taking women, elderly people and children from their homes in Río Negro at six in the morning and holding them in the school, where the women were made to cook. The group was then taken to Cerro Pacoxom, where they were tortured and raped, beginning with the youngest women, and finally killed, beginning with the women. Some children were spared and adopted.",
+        "source": {
+            "name": "REMHI",
+            "ref": "Masacre #83 (15 testimonies)",
+            "url": "https://www.remhi.org.gt/bd/ver_masacre2.php?cual=83",
+            "retrievedAt": "2026-11-29",
+            "testimonies": [
+                470,
+                540,
+                541,
+                542,
+                543,
+                544,
+                545,
+                546,
+                1118,
+                2026,
+                2030,
+                3008,
+                3009,
+                3336,
+                7449
+            ]
+        },
+        "notes": [
+            "Total: The CEH estimates 177 killed, 70 women and 107 children. REMHI testimonies give between 126 and 200.",
+            "Remains: An exhumation in 1994 found 143 sets of remains in three graves, 85 of them children.",
+            "Date: Seven REMHI testimonies give 13 March 1982. The rest give the year only, a different year, or no date.",
+            "Names: From REMHI's record of this massacre. Entries repeated across testimonies are listed once, and some record a first name only. Spelling follows REMHI.",
+            "Responsibility: Testimonies name the army and the civil patrols (PAC), and one adds military commissioners. Individuals named only in testimony are not reproduced here."
+        ],
+        "research": {
+            "context": "Pacoxom is one of five massacres the Inter-American Court recognised against the Río Negro community between 1980 and 1982: 4 March 1980, 13 February 1982 (Xococ), 13 March 1982 (Pacoxom), 14 May 1982 (Los Encuentros) and 14 September 1982 (Agua Fría). The CEH counts 74 people from Río Negro killed at Xococ, 79 at Los Encuentros and 92 at Agua Fría. REMHI testimonies place Pacoxom a month after Xococ.",
+            "aftermath": "Eighteen children survived and were taken to Xococ, where they were forced to live with members of the civil patrols for almost two years. In 1998 a court in Rabinal convicted three former Xococ patrol members of the massacre. In 2012 the Inter-American Court issued its judgment on the Río Negro massacres.",
+            "references": [
+                {
+                    "label": "CEH, Guatemala: Memoria del Silencio, illustrative case 10 (Río Negro)",
+                    "url": "https://www.plazapublica.com.gt/sites/default/files/tomo_6_y_7_anexo_i_casos_ilustrativos_1.pdf#page=45"
+                },
+                {
+                    "label": "Inter-American Court: Río Negro Massacres v. Guatemala (2012)",
+                    "url": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_250_esp.pdf"
+                },
+                {
+                    "label": "Inter-American Court: case summary",
+                    "url": "https://biblioteca.corteidh.or.cr/tablas/fichas/rionegro.pdf"
+                }
+            ]
+        }
+    },
+    {
+        "id": "m-003",
+        "code": "M-003",
+        "title": "Plan de Sánchez",
+        "place": {
+            "departamento": "Baja Verapaz",
+            "municipio": "Rabinal",
+            "community": "Plan de Sánchez"
+        },
+        "date": {
+            "year": 1982,
+            "month": 7,
+            "day": 18,
+            "precision": "day"
+        },
+        "victims": {
+            "total": 268,
+            "named": 40,
+            "unnamed": null,
+            "basis": "figure established by the Inter-American Court"
+        },
+        "names": [
+            {
+                "label": "Victoria Jerónimo Grave",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Dominga Corazón Jerónimo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Dolores Alvarado Corazón",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Francisca Jerónimo Corazón",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Modesta Cajbón Grave",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Esteban Grave Cajbón",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Francisco Grave Cajbón",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juana Grave Cajbón",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Julia Jerónimo Grave",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Angelina Manuel Jerónimo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Graciela Manuel Jerónimo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rosa Manuel Jerónimo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Dolores Ic Rojas",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Petronila Xitumul",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Zoila Manuel Xitumul",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Hilda Manuel Xitumul",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Baudilio Enrique Manuel Xitumul",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Francisco Toj Manuel",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Clara Toj Manuel",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rosendo Toj Manuel",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Bernardina Jerónimo Tecú",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Candelaria Jerónimo Tecú",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Delfina Jerónimo Tecú",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Filadelfo Jerónimo Tecú",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Francisca Jerónimo Tecú",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rosalía Jerónimo Tecú",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juliana Jerónimo Tecú",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Guillerma Grave Manuel",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Gabina Tecú Chajáj",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rufina Xitumul Iboy",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Felipa Alvarado Padilla",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Balvina Cajbón Manuel",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Angelina Grave Cajbón",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "José Cruz Grave Cajbón",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Dominga Grave Cajbón",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Elena Grave Cajbón",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Mariana Chajáj Luis",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Francisco Tecú Manuel",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Benedicto Tecú Chajáj",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Daniel Tecú Chajáj",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            }
+        ],
+        "summary": "On Sunday 18 July 1982, market day in Rabinal, a group of about sixty soldiers, military commissioners, judicial police, civilian informants and civil patrollers arrived in Plan de Sánchez. They separated the girls and young women, who were abused, raped and killed. The older women, the men and the children were held in another place and killed with grenades and fire when the house was set alight. Most of those killed were Maya Achí.",
+        "source": {
+            "name": "Inter-American Court of Human Rights",
+            "ref": "Plan de Sánchez Massacre v. Guatemala, Reparations, Series C No. 116 (19 November 2004)",
+            "url": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_116_esp.pdf",
+            "retrievedAt": "2026-11-29"
+        },
+        "notes": [
+            "Total: The Court takes about 268 as proven. Two witnesses told it about 280 to 284.",
+            "Remains: Exhumations in 1994 and 1996 recovered at least 88 sets of remains. 29 were identified.",
+            "Names: Relatives of recognised survivors whom the Court lists as killed. This is not a complete list of the dead.",
+            "Responsibility: The Court records an operation by members of the army, military commissioners, judicial police, civilian informants and civil patrollers."
+        ],
+        "research": {
+            "context": "Plan de Sánchez is a village in Rabinal, a municipality mostly inhabited by Maya Achí people. Survivors told the Court that the army had visited regularly since 1981, taking young men for military service, and that civil patrols watched the village. Before the massacre the community had about forty families. Victims also came from neighbouring communities, including Chipuerta, Raxjut, Coxojabaj, Concul and Chichupac.",
+            "aftermath": "The next day military commissioners ordered the survivors to bury the dead within hours, in a pit, without Maya funeral rites. Survivors hid in the mountains for years and were later forced into civil patrols. In 1994 the Forensic Anthropology Team began exhuming the graves, and from then on some families could bury their relatives with Maya ceremonies. In April 2004 the state withdrew its objections and accepted its responsibility before the Court, which issued judgments that April and in November 2004. The Court noted that no one had been legally linked to the investigation.",
+            "references": [
+                {
+                    "label": "Inter-American Court: Plan de Sánchez Massacre v. Guatemala, merits (2004)",
+                    "url": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_105_esp.pdf"
+                },
+                {
+                    "label": "Inter-American Court: case summary",
+                    "url": "https://www.corteidh.or.cr/tablas/fichas/masacreplan.pdf"
+                }
+            ]
+        }
+    },
+    {
+        "id": "m-004",
+        "code": "M-004",
+        "title": "Las Dos Erres",
+        "place": {
+            "departamento": "Petén",
+            "municipio": "La Libertad",
+            "community": "Las Dos Erres"
+        },
+        "date": {
+            "year": 1982,
+            "month": 12,
+            "day": 6,
+            "precision": "day"
+        },
+        "victims": {
+            "total": 216,
+            "named": 211,
+            "unnamed": null,
+            "basis": "minimum established by the Inter-American Court"
+        },
+        "names": [
+            {
+                "label": "Gerónimo Muñoz Batres",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "José Domingo Batres",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Elvida Cano Aguilar",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Margarita Cortes",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Abel Muñoz Cano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Bernabe Muñoz Cano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Vilma Muñoz Cano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Oralia Muñoz Cano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Isabel Muñoz Cano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Elizabeth Muñoz Cano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Geronimo Muñoz Cano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Cayetano Ruano Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Irma Aracely Ruano Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Nery Ruano Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Isabel Ruano Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Paulina Ruano Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Tito Ruano Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Mártir Alfonso Ruano Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Esperanza Consuelo Ruano Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Obdulio Ruano Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Mirian Ruano Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Edgar Leonel Ruano Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juan Mejía Echeverría",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Jose Antonio Mejía Morales",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Estanislao González",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Josefina Arreaga de Galicia",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Miguel Ángel Galicia",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Maribel Galicia Arreaga",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Samuel Galicia Arreaga",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Raquel Galicia Arreaga",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Noé Galicia Arreaga",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Celso Martínez Gómez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Cristina Castillo Alfaro",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Santos Pernillo Jiménez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Hilario Pernillo Jiménez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Graciela Pernillo Jiménez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Agustín Loaiza Contreras",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Benedicto Granados",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Marcelino Granados Juárez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Raúl Antonio Corrales Hércules",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Tomas de Jesús Romero Ramírez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Abel Granados Sandoval",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Adelso Granados Rodríguez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Mirian Granados Rodríguez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Leticia Granados Rodríguez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Irma Granados Rodríguez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Carlos Enrique Granados Rodríguez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Elida Esperanza González Arreaga",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Ana Alcira González Arreaga",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rubilio Armando Barahona Medrano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Catarino Medrano Pérez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juan Pablo Arévalo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Marta de Jesús Valle de Arévalo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Josué Arévalo Valle",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Dina Elizabeth Arévalo Valle",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Joel Arévalo Valle",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Abel Antonio Arévalo Valle",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Dora Patricia López Arévalo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Elda Rubí Hernández Lima",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Justiniano Hernández Lima",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Bertila Hernández Lima",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Angelina Hernández Lima",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Fernando García",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Francisca Leticia Megía",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Germayin Mayen Alfaro",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Audias Mayen Alfaro",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Marta Maleny Mayen",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Victor Manuel Campos López",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Salvador Campos López",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "José Rubén Campos López",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Canuto Pérez Morales",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Cecilio Gustavo Pérez López",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Abel Pérez López",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Gladis Judith Aldana Canan",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Edi Rolando Aldana Canan",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Ana Maritza Aldana Canan",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Franciso Mayen Ramírez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rolando Barrientos Corado",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Dionicio Ruano Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juan López Méndez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Francisco Deras Tejada",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Francisco González Palma",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rigoberto Ruano Aquino",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Lencho Portillo Pérez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Arturo Salazar Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "José Esteban Romero",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Natividad de Jesús Ramirez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Ines Romero Ramírez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Paula Romero Ramírez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Maximiliano Peralta Chinchilla",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Gilberta Hernández García",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Geovani Ruano Hernández",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Jaime Ruano Hernández",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Linares Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rosa García Linares",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Silvia García Linares",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Santos Cermeño Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Isidro Alonzo Rivas",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Marcelino Ruano Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Manuel Ruano Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Jorge Ruano Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Marcelino Ruano Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Anabela Adela Ruano Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Consuelo Esperanza Ruano Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Patrocinio García Barahona",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Franciso Javier Cabrera Galeano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Solero Salazar Cano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Eren Rene Salazar Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Elsa Oralia Salazar Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Irma Consuelo Salazar Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Edgar Rolando Salazar Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Leonarda Lima Moran",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Fredy de Jesús Cabrera Lima",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Lorenzo Corado Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Toribio López Ruano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Santos López Ruano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Alicia López Ruano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Mariano López Ruano",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Clorinda Recinos",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Eleluina Catañeda Recinos",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Antonio Castañeda Recinos",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Cesar Castañeda Recinos",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Alfredo Castañeda Recinos",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Esther Castañeda Recinos",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Enma Castañeda Recinos",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Maribel Castañeda Recinos",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Israel Medrano Flores",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rene Jiménez Flores",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Victoriano Jiménez Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Lucita Jiménez Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Lilian Jiménez Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Mayra Jiménez Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Adan Jiménez Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Baldomero Jiménez Castillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Lucita Castillo Pineda",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Odilia Pernillo Pineda",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rudy Cermeño Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Amparo Cermeño Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Wendy Yesenia Cermeño Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Santos Oliverio Cermeño",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Jeremías Jiménez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Serapio García García",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Timoteo Morales Pérez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Everildo Granados Sandoval",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Euralio Granados Sandoval",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Angelina Escobar Osorio de Granados",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Ilda Rodríguez Cardona de Granados",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Francisco de Jesús Guevara",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Noé Guevara Yanes",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Roberto Pineda García",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juana Linares Pernillo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Leonel Pineda Linares",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Dora Alicia Pineda Linares",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Adán Pineda Linares",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Sonia Pineda Linares",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Felipe Arreaga",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Luis Alberto Arreaga Alonzo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Carmela Arreaga Alonso",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juan Humberto Arreaga Alonzo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rosa Lorena Arreaga Alonzo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juana Maura Arrega Alonzo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Decidora Marroquín Miranda",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Vilma Pastora Coto Rivas",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Leonarda Antonio Coto",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juan Antonio Cermeño Ortega",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Sotero Cermeño Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Julia Arana Pineda",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Horacio Cermeño Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Olivia Cermeño Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Catalino Cermeño Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Ramiro Cermeño Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María del Rosario Cermeño Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rosa María Cermeño Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Julio Cesar Cermeño Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Ricardo Cermeño Arana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Julián Jiménez Jerónimo",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Petrona Cristales Motepeque",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Víctor Manuel Corado Osorio",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Víctor Hugo Corado Cirstales",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rony Corado Cristales",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Adelso Corado Cristales",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Félix Hernández Moran",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Dora Alicia Hernández",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Antonia Hernández",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Dorca Hernández",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Blanca Hernández",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Federico Ruano Aquino",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Cristóbal Aquino Gudiel",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juana Aquino Gudiel",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juan de Dios Falla Mejía",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Ramiro Gómez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Ramiro Aldana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Albina Canan Aldana",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Delia Aracely Aldana Canan",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Sandra Nohemi Aldana Canan",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Rosa Albina Aldana Canan",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Mario Amilcar Mayen Ramírez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Juan Carlos Mayen Ramírez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Maynor Mayen Aquino",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Edelmira Mayen Aquino",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Marco Antonio Mayen Aquino",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Sonia Ruano García",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Raquel Silvestre Ruano García",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Olivero Ruano García",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Héctor Corado Cristales",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Albino Israel González Carias",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Sotero Cermeño Barahona",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "María Magdalena Granados Rodríguez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Amanda Granados Rodríguez",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Próspero Ramírez Peralta",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            },
+            {
+                "label": "Guadalupe Nelia Ramírez González",
+                "remhiName": null,
+                "via": "Inter-American Court"
+            }
+        ],
+        "summary": "Between 6 and 8 December 1982 a platoon of Kaibil special forces, ordered to dress as guerrillas, killed at least 216 residents of the Las Dos Erres settlement. They shut the men in the school and the women and children in the evangelical church. The men were taken to an unfinished well and shot, then the women and children. Girls were raped on the way, and pregnant women were beaten until they miscarried. One soldier took a surviving child and registered him under his own surname.",
+        "source": {
+            "name": "Inter-American Court of Human Rights",
+            "ref": "Las Dos Erres Massacre v. Guatemala, Series C No. 211 (24 November 2009)",
+            "url": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_211_esp.pdf",
+            "retrievedAt": "2026-11-29"
+        },
+        "notes": [
+            "Total: The Court establishes at least 216 deaths. The state's 2000 acknowledgement says about 300, and the case filing says 251.",
+            "Remains: 162 sets of remains were exposed in the 1994–1995 exhumations.",
+            "Names: Those the Court lists as having died. Spelling follows the judgment, including apparent typographical errors. Five children are recorded without a name.",
+            "Responsibility: The Court records that members of the Kaibil special forces carried out the massacre."
+        ],
+        "research": {
+            "context": "Las Dos Erres was a settlement in La Libertad, Petén, founded in 1978 by farmers who came for land under a government colonisation programme. By December 1982 it had roughly 300 to 350 inhabitants. The Court records that residents refused to join a civil patrol outside their own community and were accused of links to the guerrilla. After guerrillas ambushed an army convoy nearby, a platoon of Kaibiles was sent to recover the stolen weapons.",
+            "aftermath": "On 9 December neighbours from Las Cruces found the settlement empty, and the local army commander told them guerrillas had taken the people to Mexico. Exhumations began in July 1994 after a complaint by FAMDEGUA, and 162 sets of remains were exposed in 1995. In 1996 the defence ministry said the documents from that period had been burned. Arrest warrants issued in 1999 and 2000 were suspended by a series of appeals. One of the two child survivors, taken in by a Kaibil and registered under another name, found his biological family in 1999 and recovered his name in 2002. In 2009 the Court ruled on the state's failure to investigate and punish the massacre.",
+            "references": []
+        }
+    },
+    {
+        "id": "m-005",
+        "code": "M-005",
+        "title": "Chichupac",
+        "place": {
+            "departamento": "Baja Verapaz",
+            "municipio": "Rabinal",
+            "community": "Chichupac (Xeabaj)"
+        },
+        "date": {
+            "year": 1982,
+            "month": 1,
+            "day": 8,
+            "precision": "day"
+        },
+        "victims": {
+            "total": null,
+            "named": 68,
+            "unnamed": null,
+            "basis": null
+        },
+        "names": [
+            {
+                "label": "Camilo",
+                "remhiName": "(sin especificar), CAMILO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Demetrio",
+                "remhiName": "(sin especificar), DEMETRIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Emilio",
+                "remhiName": "(sin especificar), EMILIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Gregorio",
+                "remhiName": "(sin especificar), GREGORIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Mac",
+                "remhiName": "(sin especificar), MAC",
+                "via": "REMHI"
+            },
+            {
+                "label": "Teresa Acoj",
+                "remhiName": "ACOJ, TERESA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Manuel Alquejay, b. 1922",
+                "remhiName": "ALQUEJAY, MANUEL",
+                "via": "REMHI"
+            },
+            {
+                "label": "Santiago Alvarado",
+                "remhiName": "ALVARADO, SANTIAGO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Vicente Alvarado",
+                "remhiName": "ALVARADO, VICENTE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Antonio Alvarado Gonzalez",
+                "remhiName": "ALVARADO GONZALEZ, ANTONIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Félix Alvarado Xitumul",
+                "remhiName": "ALVARADO XITUMUL, FELIX",
+                "via": "REMHI"
+            },
+            {
+                "label": "Demetrio Cahuec",
+                "remhiName": "CAHUEC, DEMETRIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Domingo Cahuec Sic, b. 1940",
+                "remhiName": "CAHUEC SIC, DOMINGO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Alberto Chen",
+                "remhiName": "CHEN, ALBERTO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Demetrio Chen",
+                "remhiName": "CHEN, DEMETRIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Patrocinio Chen Galiego",
+                "remhiName": "CHEN GALIEGO, PATROCINIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Pedro Chen Sic, b. 1928",
+                "remhiName": "CHEN SIC, PEDRO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Francisco De Paz",
+                "remhiName": "DE PAZ, FRANCISCO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Lorenzo De Paz",
+                "remhiName": "DE PAZ, LORENZO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Rafael De Paz",
+                "remhiName": "DE PAZ, RAFAEL",
+                "via": "REMHI"
+            },
+            {
+                "label": "Roberto Galiego Chen",
+                "remhiName": "GALIEGO CHEN, ROBERTO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Pedro Galiego Lopez",
+                "remhiName": "GALIEGO LOPEZ, PEDRO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Julio Garniga",
+                "remhiName": "GARNIGA, JULIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Felipe Garniga Ixpata, b. 1977",
+                "remhiName": "GARNIGA IXPATA, FELIPE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Teodoro Gonzales",
+                "remhiName": "GONZALES, TEODORO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Luciano Gonzalez",
+                "remhiName": "GONZALEZ, LUCIANO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Mateo Grave, b. 1936",
+                "remhiName": "GRAVE, MATEO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Julia Ixpata",
+                "remhiName": "IXPATA, JULIA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Agustín Juarez",
+                "remhiName": "JUAREZ, AGUSTIN",
+                "via": "REMHI"
+            },
+            {
+                "label": "Alberto Juarez",
+                "remhiName": "JUAREZ, ALBERTO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Benito Juarez",
+                "remhiName": "JUAREZ, BENITO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Camilo Juarez, b. 1942",
+                "remhiName": "JUAREZ, CAMILO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Clemente Juarez",
+                "remhiName": "JUAREZ, CLEMENTE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Domingo Juarez",
+                "remhiName": "JUAREZ, DOMINGO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Víctor Juarez",
+                "remhiName": "JUAREZ, VICTOR",
+                "via": "REMHI"
+            },
+            {
+                "label": "Virgilio Juarez",
+                "remhiName": "JUAREZ, VIRGILIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Agustín Juarez Ixpancoc",
+                "remhiName": "JUAREZ IXPANCOC, AGUSTIN",
+                "via": "REMHI"
+            },
+            {
+                "label": "Clemente Juarez Ixpancoc",
+                "remhiName": "JUAREZ IXPANCOC, CLEMENTE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Raymundo Juarez Lopez, b. 1964",
+                "remhiName": "JUAREZ LOPEZ, RAYMUNDO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Alberto Juarez Perez",
+                "remhiName": "JUAREZ PEREZ, ALBERTO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Apolinario Juarez Perez",
+                "remhiName": "JUAREZ PEREZ, APOLINARIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Agustín Juarez Valey, b. 1947",
+                "remhiName": "JUAREZ VALEY, AGUSTIN",
+                "via": "REMHI"
+            },
+            {
+                "label": "Camilo Juarez Valey",
+                "remhiName": "JUAREZ VALEY, CAMILO",
+                "via": "REMHI"
+            },
+            {
+                "label": "José Lino Cahuec",
+                "remhiName": "LINO CAHUEC, JOSE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Eulogio Morales",
+                "remhiName": "MORALES, EULOGIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Andrea Osorio Galiano",
+                "remhiName": "OSORIO GALIANO, ANDREA",
+                "via": "REMHI"
+            },
+            {
+                "label": "Susan Pangon Cuja, b. 1933",
+                "remhiName": "PANGON CUJA, SUSAN",
+                "via": "REMHI"
+            },
+            {
+                "label": "Emilio Siana",
+                "remhiName": "SIANA, EMILIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Evaristo Siana",
+                "remhiName": "SIANA, EVARISTO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Francisco Sic",
+                "remhiName": "SIC, FRANCISCO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Pedro Sic",
+                "remhiName": "SIC, PEDRO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Vicente Sic",
+                "remhiName": "SIC, VICENTE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Marcelo Sic Chen, b. 1960",
+                "remhiName": "SIC CHEN, MARCELO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Cruz Sic Cuxum, b. 1949",
+                "remhiName": "SIC CUXUM, CRUZ",
+                "via": "REMHI"
+            },
+            {
+                "label": "Mateo Sic Cuja, b. 1912",
+                "remhiName": "SIC CUJA, MATEO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Timoteo Sic Cuja, b. 1922",
+                "remhiName": "SIC CUJA, TIMOTEO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Francisco Sic Cuxum, b. 1946",
+                "remhiName": "SIC CUXUM, FRANCISCO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Pedro Sic Jeronimo",
+                "remhiName": "SIC JERONIMO, PEDRO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Dionisio Sic Osorio, b. 1952",
+                "remhiName": "SIC OSORIO, DIONISIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Vicente Sic Osorio, b. 1944",
+                "remhiName": "SIC OSORIO, VICENTE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Francisco Sic Sic, b. 1951",
+                "remhiName": "SIC SIC, FRANCISCO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Maximiliano Sic Xitumul, b. 1922",
+                "remhiName": "SIC XITUMUL, MAXIMILIANO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Silvestre Sic Xitumul, b. 1919",
+                "remhiName": "SIC XITUMUL, SILVESTRE",
+                "via": "REMHI"
+            },
+            {
+                "label": "Maximiliano Sis Valey",
+                "remhiName": "SIS VALEY, MAXIMILIANO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Alfonso Sucup Juarez",
+                "remhiName": "SUCUP JUAREZ, ALFONSO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Pedro Tum",
+                "remhiName": "TUM, PEDRO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Gregorio Valey",
+                "remhiName": "VALEY, GREGORIO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Pedro Valey",
+                "remhiName": "VALEY, PEDRO",
+                "via": "REMHI"
+            }
+        ],
+        "summary": "REMHI testimonies describe soldiers ordering residents to decorate the village for a visit by the Cobán zone commander, who was to hand out gifts to the children at the clinic. Once the community had gathered, the women and children were sent home and the men were held at the community centre, surrounded by soldiers. Men whose names were on a list were taken into the clinic, where testimonies say they were killed, or tortured and then killed elsewhere. Most of the victims were catechists of the community.",
+        "source": {
+            "name": "REMHI",
+            "ref": "Masacre #97 (12 testimonies)",
+            "url": "https://www.remhi.org.gt/bd/ver_masacre2.php?cual=97",
+            "retrievedAt": "2026-11-29",
+            "testimonies": [
+                524,
+                525,
+                526,
+                534,
+                675,
+                5278,
+                7446,
+                7447,
+                7460,
+                7461,
+                7462,
+                7463
+            ]
+        },
+        "notes": [
+            "Total: Most testimonies give 32 victims, one gives 35 and one gives 200. Together they name more than twice as many people, so no total is established.",
+            "Date: Seven testimonies give 8 January 1982. The rest give 7 January, a different year, or no date.",
+            "Names: From REMHI's record of this massacre. Entries repeated across testimonies are listed once, and some record a first name only. Spelling follows REMHI.",
+            "Responsibility: Testimonies name the army, and some add the civil patrols (PAC) or the judicial police."
+        ],
+        "research": {
+            "context": "Chichupac is a village in the municipality of Rabinal, where the Inter-American Court has also recognised the massacres at Plan de Sánchez and Río Negro. The Court issued its judgment on Chichupac and neighbouring communities on 30 November 2016.",
+            "aftermath": "",
+            "references": []
+        }
+    },
+    {
+        "id": "m-006",
+        "code": "M-006",
+        "title": "Xamán",
+        "place": {
+            "departamento": "Alta Verapaz",
+            "municipio": "Chisec",
+            "community": "Finca Xamán (Aurora 8 de Octubre)"
+        },
+        "date": {
+            "year": 1995,
+            "month": 10,
+            "day": 5,
+            "precision": "day"
+        },
+        "victims": {
+            "total": 11,
+            "named": 10,
+            "unnamed": null,
+            "basis": "Inter-American Court and CEH"
+        },
+        "names": [
+            {
+                "label": "Abel Pérez Ramírez",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Andrés Miguel Mateo",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Carlos Fernando Chop Chip",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Hilaria Morente de la Cruz",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Juana Jacinto Felipe",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Manuela Mateo Antonio",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Pablo Coc Coc",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Pedro Diego Andrés",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Pedro Medina Sánchez",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Santiago Pop Coc",
+                "remhiName": null,
+                "via": "CEH"
+            }
+        ],
+        "summary": "On 5 October 1995 an army patrol of 26 soldiers entered Aurora 8 de Octubre, a community on Finca Xamán founded a year earlier by families returning from refuge in Mexico. Residents asked the soldiers to explain their presence. As the patrol tried to leave, soldiers shot a woman and then fired in all directions. Eleven people were killed and 29 wounded. A soldier later shot dead an eight-year-old boy who was walking along a path with his fishing rod.",
+        "source": {
+            "name": "Inter-American Court of Human Rights",
+            "ref": "Coc Max et al. (Xamán Massacre) v. Guatemala, Series C No. 356 (22 August 2018)",
+            "url": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_356_esp.pdf",
+            "retrievedAt": "2026-11-29"
+        },
+        "notes": [
+            "Total: Eleven killed in both the Court's judgment and the CEH account. The CEH counts 28 wounded and the Court 29. The Commission says three of the wounded died later.",
+            "Children: The CEH records two children among the dead. The Court records three, a girl and two boys.",
+            "Names: Taken from the CEH's list of those killed. The list gives the name Pablo Coc Coc twice, so it appears here once.",
+            "Responsibility: The Court and the CEH record that members of an army patrol fired on the community."
+        ],
+        "research": {
+            "context": "The community was founded in 1994 by about 90 families who had returned from Mexico, joined by about 50 families already living on the finca. Most had survived massacres in their home villages in 1982. The 1992 agreements that governed their return were widely understood by returnees as a promise that the army would not enter or patrol near their communities. On the day of the massacre they were preparing to celebrate the community's first anniversary.",
+            "aftermath": "The next day President Ramiro de León Carpio visited the community and acknowledged institutional responsibility. The defence minister resigned and the commander of the military zone was dismissed. After Rigoberta Menchú challenged the military court's jurisdiction, the case moved to the civilian courts in January 1996. In 2004 fourteen soldiers were convicted of extrajudicial execution and sentenced to forty years, and the sentences became final in 2005. Eleven other members of the patrol were still fugitives in 2018, when the Inter-American Court issued its judgment.",
+            "references": [
+                {
+                    "label": "CEH, Guatemala: Memoria del Silencio, illustrative case 3 (Xamán)",
+                    "url": "https://www.plazapublica.com.gt/sites/default/files/tomo_6_y_7_anexo_i_casos_ilustrativos_1.pdf#page=37"
+                }
+            ]
+        }
+    },
+    {
+        "id": "m-007",
+        "code": "M-007",
+        "title": "Chipiacul",
+        "place": {
+            "departamento": "Chimaltenango",
+            "municipio": "Patzún",
+            "community": "Aldea Chipiacul"
+        },
+        "date": {
+            "year": 1982,
+            "month": 4,
+            "day": 25,
+            "precision": "day"
+        },
+        "victims": {
+            "total": 50,
+            "named": 10,
+            "unnamed": null,
+            "basis": "names on the memorial plaque"
+        },
+        "names": [
+            {
+                "label": "Adelino Xinico",
+                "remhiName": null,
+                "via": "Memorial para la Concordia"
+            },
+            {
+                "label": "Adrian Yaqui Yos",
+                "remhiName": null,
+                "via": "Memorial para la Concordia"
+            },
+            {
+                "label": "Alberto Ajú Sicajá",
+                "remhiName": null,
+                "via": "Memorial para la Concordia"
+            },
+            {
+                "label": "Alberto Cocón",
+                "remhiName": null,
+                "via": "Memorial para la Concordia"
+            },
+            {
+                "label": "Alberto Tzuquen",
+                "remhiName": null,
+                "via": "Memorial para la Concordia"
+            },
+            {
+                "label": "Alejandro Coy",
+                "remhiName": null,
+                "via": "Memorial para la Concordia"
+            },
+            {
+                "label": "Balvino Chuc Ajú",
+                "remhiName": null,
+                "via": "Memorial para la Concordia"
+            },
+            {
+                "label": "Bernardo Xinico",
+                "remhiName": null,
+                "via": "Memorial para la Concordia"
+            },
+            {
+                "label": "Daniel Cocón Xinico",
+                "remhiName": null,
+                "via": "Memorial para la Concordia"
+            },
+            {
+                "label": "Daniel Yaqui",
+                "remhiName": null,
+                "via": "Memorial para la Concordia"
+            }
+        ],
+        "summary": "The army and civil patrols killed residents of Chipiacul, a Kaqchikel village in Patzún, in two massacres in 1982, on 25 April and 28 July. A plaque in the village hall lists fifty people killed in the two massacres.",
+        "source": {
+            "name": "Memorial para la Concordia",
+            "ref": "Placa en Aldea Chipiacul, Patzún",
+            "url": "https://mapeo.memorialparalaconcordia.org/article.php?id=115",
+            "retrievedAt": "2026-11-29"
+        },
+        "notes": [
+            "Total: The memorial plaque lists fifty names for the two massacres, on 25 April and 28 July 1982. The date shown is that of the first.",
+            "Names: Ten of the fifty names on the plaque, in alphabetical order, as published by the Memorial para la Concordia.",
+            "Responsibility: The memorial attributes both massacres to the army and the civil patrols."
+        ],
+        "research": {
+            "context": "Chipiacul is a village of Kaqchikel smallholders about 14 kilometres west of Patzún town. After the 1976 earthquake peasant organisations grew quickly in the municipality, and in 1979 the first members of the guerrilla groups EGP and PGT arrived. In early 1982 the army set up a detachment in Patzún and organised civil patrols. During 1982 more than ten men disappeared from Chipiacul.",
+            "aftermath": "The plaque in the village hall reads, in Spanish, “For all the victims of the internal armed conflict of the village of Chipiacul, Patzún, Chimaltenango.”",
+            "references": [
+                {
+                    "label": "CEH, Guatemala: Memoria del Silencio, illustrative case 19 (Chipiacul)",
+                    "url": "https://www.plazapublica.com.gt/sites/default/files/tomo_6_y_7_anexo_i_casos_ilustrativos_1.pdf#page=65"
+                }
+            ]
+        }
+    },
+    {
+        "id": "m-008",
+        "code": "M-008",
+        "title": "Río Pixcayá",
+        "place": {
+            "departamento": null,
+            "municipio": null,
+            "community": "Río Pixcayá"
+        },
+        "date": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "precision": "unknown"
+        },
+        "victims": {
+            "total": null,
+            "named": null,
+            "unnamed": null
+        },
+        "names": [],
+        "summary": "Massacre at the Pixcayá river. Details to be completed from the REMHI record.",
+        "source": {
+            "name": "REMHI",
+            "ref": "TODO: record number / tomo page",
+            "url": null,
+            "retrievedAt": null
+        },
+        "notes": "CEH illustrative case no. 50. Fill place, date and count from REMHI/CEH."
+    },
+    {
+        "id": "m-009",
+        "code": "M-009",
+        "title": "Cuarto Pueblo",
+        "place": {
+            "departamento": "Quiché",
+            "municipio": "Ixcán",
+            "community": "Cuarto Pueblo"
+        },
+        "date": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "precision": "unknown"
+        },
+        "victims": {
+            "total": null,
+            "named": null,
+            "unnamed": null
+        },
+        "names": [],
+        "summary": "Massacre in the community of Cuarto Pueblo. Details to be completed from the REMHI record.",
+        "source": {
+            "name": "REMHI",
+            "ref": "TODO: record number / tomo page",
+            "url": null,
+            "retrievedAt": null
+        },
+        "notes": "Appears in REMHI victim listings as 'Cuarto Pueblo'. The Ixcán/Quiché location is my assumption: confirm in the REMHI record, then fill date and count."
+    },
+    {
+        "id": "m-010",
+        "code": "M-010",
+        "title": "Rabinal (15 September 1981)",
+        "place": {
+            "departamento": "Baja Verapaz",
+            "municipio": "Rabinal",
+            "community": "Plaza de Rabinal, Cerro Santa María"
+        },
+        "date": {
+            "year": 1981,
+            "month": 9,
+            "day": 15,
+            "precision": "day"
+        },
+        "victims": {
+            "total": null,
+            "named": 2,
+            "unnamed": null,
+            "basis": null
+        },
+        "names": [
+            {
+                "label": "Pedro Cuscum, b. 1936",
+                "remhiName": "CUSCUM, PEDRO",
+                "via": "REMHI"
+            },
+            {
+                "label": "Pedro Toj, b. 1936",
+                "remhiName": "TOJ, PEDRO",
+                "via": "REMHI"
+            }
+        ],
+        "summary": "REMHI testimonies describe soldiers closing the four entrances to Rabinal after the 15 September parade, when people had gathered in the town. Shooting broke out in front of the church, and judicial police held about 200 people over the age of twelve at roadblocks. A list was produced and people were tortured and killed. Those taken away alive were tortured and killed at Cerro Santa María and thrown into a ravine.",
+        "source": {
+            "name": "REMHI",
+            "ref": "Masacre #116 (4 testimonies)",
+            "url": "https://www.remhi.org.gt/bd/ver_masacre2.php?cual=116",
+            "retrievedAt": "2026-11-29",
+            "testimonies": [
+                1126,
+                3016,
+                5082,
+                7462
+            ]
+        },
+        "notes": [
+            "Total: One testimony gives 400 victims. The others give no figure. No total is established.",
+            "Date: Three testimonies give 15 September 1981 and one gives 1982.",
+            "Names: From REMHI's record of this massacre. Most victims are recorded only as unknown.",
+            "Responsibility: Testimonies name the army, the judicial police, military commissioners and the civil patrols (PAC)."
+        ],
+        "research": {
+            "context": "",
+            "aftermath": "",
+            "references": []
+        }
+    },
+    {
+        "id": "m-011",
+        "code": "M-011",
+        "title": "TODO: pick from REMHI (sort massacres by number of victims)",
+        "place": {
+            "departamento": null,
+            "municipio": null,
+            "community": null
+        },
+        "date": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "precision": "unknown"
+        },
+        "victims": {
+            "total": null,
+            "named": null,
+            "unnamed": null
+        },
+        "names": [],
+        "summary": "TODO: one or two factual sentences in your own words",
+        "source": {
+            "name": "REMHI",
+            "ref": "TODO: record number / tomo page",
+            "url": null,
+            "retrievedAt": null
+        },
+        "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
+    },
+    {
+        "id": "m-012",
+        "code": "M-012",
+        "title": "TODO: pick from REMHI (sort massacres by number of victims)",
+        "place": {
+            "departamento": null,
+            "municipio": null,
+            "community": null
+        },
+        "date": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "precision": "unknown"
+        },
+        "victims": {
+            "total": null,
+            "named": null,
+            "unnamed": null
+        },
+        "names": [],
+        "summary": "TODO: one or two factual sentences in your own words",
+        "source": {
+            "name": "REMHI",
+            "ref": "TODO: record number / tomo page",
+            "url": null,
+            "retrievedAt": null
+        },
+        "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
+    },
+    {
+        "id": "m-013",
+        "code": "M-013",
+        "title": "TODO: pick from REMHI (sort massacres by number of victims)",
+        "place": {
+            "departamento": null,
+            "municipio": null,
+            "community": null
+        },
+        "date": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "precision": "unknown"
+        },
+        "victims": {
+            "total": null,
+            "named": null,
+            "unnamed": null
+        },
+        "names": [],
+        "summary": "TODO: one or two factual sentences in your own words",
+        "source": {
+            "name": "REMHI",
+            "ref": "TODO: record number / tomo page",
+            "url": null,
+            "retrievedAt": null
+        },
+        "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
+    },
+    {
+        "id": "m-014",
+        "code": "M-014",
+        "title": "TODO: pick from REMHI (sort massacres by number of victims)",
+        "place": {
+            "departamento": null,
+            "municipio": null,
+            "community": null
+        },
+        "date": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "precision": "unknown"
+        },
+        "victims": {
+            "total": null,
+            "named": null,
+            "unnamed": null
+        },
+        "names": [],
+        "summary": "TODO: one or two factual sentences in your own words",
+        "source": {
+            "name": "REMHI",
+            "ref": "TODO: record number / tomo page",
+            "url": null,
+            "retrievedAt": null
+        },
+        "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
+    },
+    {
+        "id": "m-015",
+        "code": "M-015",
+        "title": "TODO: pick from REMHI (sort massacres by number of victims)",
+        "place": {
+            "departamento": null,
+            "municipio": null,
+            "community": null
+        },
+        "date": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "precision": "unknown"
+        },
+        "victims": {
+            "total": null,
+            "named": null,
+            "unnamed": null
+        },
+        "names": [],
+        "summary": "TODO: one or two factual sentences in your own words",
+        "source": {
+            "name": "REMHI",
+            "ref": "TODO: record number / tomo page",
+            "url": null,
+            "retrievedAt": null
+        },
+        "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
+    }
+]
