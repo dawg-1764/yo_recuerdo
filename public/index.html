@@ -11,7 +11,7 @@
 <body>
   <div class="scan" aria-hidden="true"></div>
 
-  <header class="masthead">
+  <header class="masthead hero" id="intro">
     <!--<p class="eyebrow">Archive &middot; Guatemala &middot; 1960&ndash;1996</p>-->
     <h1>yo_recuerdo</h1>
     <p class="lede">
@@ -30,47 +30,64 @@
 
   </header>
 
-  <section class="ledger" aria-label="Archive status" aria-live="polite">
-    <div><span id="n-total">&ndash;</span><small>case files</small></div>
-    <div><span id="n-bright">&ndash;</span><small>attended</small></div>
-    <div><span id="n-fading">&ndash;</span><small>fading</small></div>
-    <div><span id="n-floor">&ndash;</span><small>at minimum</small></div>
-    <div><span id="n-neglect">&ndash;</span><small>neglect</small></div>
-  </section>
-
+  <section class="gallery" id="gallery" aria-label="Case gallery">
   <main>
+    <div class="gallery-tools">
+      <button
+        id="view-toggle"
+        class="view-toggle"
+        type="button"
+        aria-controls="index"
+        aria-label="Pile view"
+        aria-pressed="false"
+        title="Switch to the draggable pile view"
+      >Pile view</button>
+    </div>
     <ul id="index" class="index"></ul>
   </main>
 
   <dialog id="panel" class="panel" aria-labelledby="p-title">
+    <div class="case-progress" aria-hidden="true">
+      <span class="case-progress-fill" id="dwell-progress"></span>
+    </div>
     <form method="dialog" class="panel-close">
       <button aria-label="Close case file">Close</button>
     </form>
 
     <header class="case-head">
       <p class="code" id="p-code"></p>
+      <p class="file-kind" id="p-type"></p>
       <h2 id="p-title"></h2>
       <p class="where" id="p-where"></p>
       <dl class="facts">
-        <div>
+        <div id="fact-date">
           <dt>Date</dt>
           <dd id="p-date"></dd>
         </div>
-        <div>
+        <div id="fact-victims">
           <dt>Victims</dt>
           <dd id="p-victims"></dd>
         </div>
       </dl>
     </header>
 
+    <section class="sec media-sec" id="sec-media" hidden>
+      <h3 id="p-media-heading"></h3>
+      <figure class="media-figure">
+        <img id="p-media-image" alt="" hidden>
+        <p class="small media-placeholder" id="p-media-placeholder" hidden></p>
+        <figcaption class="small" id="p-media-caption" hidden></figcaption>
+      </figure>
+    </section>
+
     <section class="sec" id="sec-summary">
-      <h3>What happened</h3>
+      <h3 id="p-summary-heading">What happened</h3>
       <p id="p-summary" class="summary"></p>
       <p class="small"><a id="p-summary-link" target="_blank" rel="noopener" hidden></a></p>
     </section>
 
     <section class="sec" id="sec-names" hidden>
-      <h3>Remembered by name</h3>
+      <h3 id="p-names-heading">Remembered by name</h3>
       <ul id="p-names" class="names"></ul>
     </section>
 
@@ -101,7 +118,6 @@
     </section>
 
     <div class="dwell-wrap">
-      <div class="dwell" id="dwell"></div>
       <p class="small" id="dwell-text">Stay with this file for a few seconds and it counts as a visit.</p>
     </div>
   </dialog>
@@ -119,6 +135,7 @@
       was last attended to. It never falls below 15%.
     </p>
   </footer>
+  </section>
 
   <script src="/socket.io/socket.io.js"></script>
   <script src="app.js"></script>

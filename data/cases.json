@@ -2631,5 +2631,26 @@
             "retrievedAt": null
         },
         "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
+    },
+    {
+        "id": "image-001",
+        "code": "I-001",
+        "type": "image",
+        "title": "Untitled image 1",
+        "media": {}
+    },
+    {
+        "id": "image-002",
+        "code": "I-002",
+        "type": "image",
+        "title": "Untitled image 2",
+        "media": {}
+    },
+    {
+        "id": "image-003",
+        "code": "I-003",
+        "type": "image",
+        "title": "Untitled image 3",
+        "media": {}
     }
 ]

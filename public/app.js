@@ -15,6 +15,8 @@ let offset = 0;        // serverNow - Date.now()
 let floor = 0.15;
 let decayDays = 30;
 let built = false;
+let pileMode = false;
+let pileZ = 0;
 let openId = null;
 let dwellTimer = null;
 
@@ -53,6 +55,66 @@ function victimsLine(c) {
     return bits.length ? bits.join(' \u00b7 ') : '\u2014';
 }
 
+function fileType(c) {
+    return typeof c.type === 'string' && c.type ? c.type : 'massacre';
+}
+function fileTypeLabel(type) {
+    const labels = {
+        massacre: 'Massacre',
+        image: 'Image',
+        'missing-persons-poster': 'Missing persons poster'
+    };
+    return Object.hasOwn(labels, type) ? labels[type] : 'Archive item';
+}
+
+function enablePileDrag(button, item, list) {
+    let drag = null;
+
+    button.addEventListener('pointerdown', (event) => {
+        if (!pileMode || event.button !== 0) return;
+
+        const listRect = list.getBoundingClientRect();
+        const itemRect = item.getBoundingClientRect();
+        drag = {
+            pointerId: event.pointerId,
+            startX: event.clientX,
+            startY: event.clientY,
+            left: itemRect.left - listRect.left - list.clientLeft,
+            top: itemRect.top - listRect.top - list.clientTop,
+            moved: false
+        };
+        item.style.setProperty('--pile-z', String(++pileZ));
+        button.setPointerCapture(event.pointerId);
+    });
+
+    button.addEventListener('pointermove', (event) => {
+        if (!drag || drag.pointerId !== event.pointerId) return;
+        const dx = event.clientX - drag.startX;
+        const dy = event.clientY - drag.startY;
+        if (!drag.moved && Math.hypot(dx, dy) > 4) {
+            drag.moved = true;
+            button.classList.add('dragging');
+        }
+        if (!drag.moved) return;
+
+        const maxLeft = Math.max(0, list.clientWidth - item.offsetWidth);
+        const maxTop = Math.max(0, list.clientHeight - item.offsetHeight);
+        item.style.left = `${Math.max(0, Math.min(maxLeft, drag.left + dx))}px`;
+        item.style.top = `${Math.max(0, Math.min(maxTop, drag.top + dy))}px`;
+    });
+
+    const endDrag = (event) => {
+        if (!drag || drag.pointerId !== event.pointerId) return;
+        button.classList.remove('dragging');
+        if (button.hasPointerCapture(event.pointerId)) {
+            button.releasePointerCapture(event.pointerId);
+        }
+        drag = null;
+    };
+    button.addEventListener('pointerup', endDrag);
+    button.addEventListener('pointercancel', endDrag);
+}
+
 // ---------- build the index ----------
 function build() {
     const ul = $('#index');
@@ -62,23 +124,36 @@ function build() {
     for (const c of cases) {
         byId[c.id] = c;
         const li = document.createElement('li');
+        li.style.setProperty('--pile-x', `${22 + Math.random() * 35}%`);
+        li.style.setProperty('--pile-y', `${8 + Math.random() * 42}%`);
+        li.style.setProperty('--pile-rotation', `${(Math.random() - 0.5) * 26}deg`);
+        li.style.setProperty('--pile-z', String(++pileZ));
         const b = el('button', 'floppy');
         b.type = 'button';
         b.dataset.id = c.id;
         // Screen readers get the full information regardless of visual fade.
-        b.setAttribute('aria-label', `${c.title}. ${placeLine(c)}. ${dateLine(c)}.`);
+        b.setAttribute('aria-label', `${fileTypeLabel(fileType(c))}: ${c.title}. ${placeLine(c)}. ${dateLine(c)}.`);
 
         const shutter = el('span', 'shutter');
         shutter.setAttribute('aria-hidden', 'true');
         const label = el('span', 'label');
         label.setAttribute('aria-hidden', 'true');
+        const cardType = fileType(c) === 'missing-persons-poster'
+            ? 'Missing poster'
+            : fileTypeLabel(fileType(c));
         label.append(
-            el('span', 'code', c.code),
+            el('span', 'code', `${cardType} \u00b7 ${c.code}`),
             el('span', 'name', c.title),
             el('span', 'meta', `${placeLine(c)} \u00b7 ${dateLine(c)}`)
         );
         b.append(shutter, label);
-        b.addEventListener('click', () => openCase(c.id));
+        b.addEventListener('click', (event) => {
+            if (!pileMode || event.detail === 0) openCase(c.id);
+        });
+        b.addEventListener('dblclick', () => {
+            if (pileMode) openCase(c.id);
+        });
+        enablePileDrag(b, li, ul);
         li.append(b);
         ul.append(li);
         buttons[c.id] = b;
@@ -86,10 +161,19 @@ function build() {
     built = true;
 }
 
-// ---------- fade + ledger, once per second ----------
+$('#view-toggle').addEventListener('click', (event) => {
+    pileMode = !pileMode;
+    $('#index').classList.toggle('pile', pileMode);
+    event.currentTarget.setAttribute('aria-pressed', String(pileMode));
+    event.currentTarget.title = pileMode
+        ? 'Drag disks to rearrange; double-click to open; click here for gallery view'
+        : 'Switch to pile view for dragging; click a disk to open it';
+});
+
+// ---------- fade state, once per second ----------
 function tick() {
     if (!built) return;
-    let bright = 0, fading = 0, atFloor = 0, sum = 0, n = 0;
+    let sum = 0, n = 0;
 
     for (const c of cases) {
         const s = state[c.id];
@@ -98,24 +182,21 @@ function tick() {
         buttons[c.id].style.setProperty('--m', m.toFixed(3));
         sum += m;
         n += 1;
-        if (m >= 0.66) bright += 1;
-        else if (m <= floor + 0.001) atFloor += 1;
-        else fading += 1;
     }
 
     const neglect = n ? (1 - sum / n) / (1 - floor) : 0;
     document.documentElement.style.setProperty('--neglect', neglect.toFixed(3));
-
-    $('#n-total').textContent = cases.length;
-    $('#n-bright').textContent = bright;
-    $('#n-fading').textContent = fading;
-    $('#n-floor').textContent = atFloor;
-    $('#n-neglect').textContent = `${Math.round(neglect * 100)}%`;
 }
 setInterval(tick, 1000);
 
 // ---------- case file dialog ----------
 const isUrl = (u) => typeof u === 'string' && /^https?:\/\//.test(u);
+const isMediaSrc = (src) => {
+    if (typeof src !== 'string') return false;
+    const value = src.trim();
+    return value.length > 0 &&
+        (/^https?:\/\//i.test(value) || (!value.startsWith('//') && !/^[a-z][a-z\d+.-]*:/i.test(value)));
+};
 
 function link(text, url) {
     const a = el('a', null, text);
@@ -132,16 +213,59 @@ function openCase(id) {
     openId = id;
     const r = c.research || {};
     const src = c.source || {};
+    const type = fileType(c);
+    const isImage = type === 'image';
+    const isPoster = type === 'missing-persons-poster';
+    const isMedia = isImage || isPoster;
 
     // header
     $('#p-code').textContent = c.code;
+    $('#p-type').textContent = fileTypeLabel(type);
     $('#p-title').textContent = c.title;
     $('#p-where').textContent = placeLine(c);
     $('#p-date').textContent = dateLine(c);
     $('#p-victims').textContent = victimsLine(c);
+    const place = c.place || {};
+    show('#p-where', [place.community, place.municipio, place.departamento].some(Boolean));
+    show('#fact-date', !!(c.date && c.date.year));
+    const v = c.victims || {};
+    show('#fact-victims', !isMedia && ['total', 'named', 'unnamed'].some((key) => v[key] != null));
 
-    // what happened
+    // images and missing-persons posters share one media template
+    const media = c.media || {};
+    $('#p-media-heading').textContent = isPoster ? 'Missing persons poster' : 'Image';
+    const mediaImage = $('#p-media-image');
+    const mediaPlaceholder = $('#p-media-placeholder');
+    const hasMediaSrc = isMediaSrc(media.src);
+    if (isMedia && hasMediaSrc) {
+        mediaImage.onerror = () => {
+            if (openId !== id) return;
+            mediaImage.hidden = true;
+            mediaPlaceholder.textContent = 'The image for this file could not be loaded.';
+            mediaPlaceholder.hidden = false;
+        };
+        mediaImage.src = media.src.trim();
+        mediaImage.alt = typeof media.alt === 'string' && media.alt.trim() ? media.alt : c.title;
+        mediaImage.hidden = false;
+        mediaPlaceholder.textContent = '';
+        mediaPlaceholder.hidden = true;
+    } else {
+        mediaImage.onerror = null;
+        mediaImage.removeAttribute('src');
+        mediaImage.alt = '';
+        mediaImage.hidden = true;
+        mediaPlaceholder.textContent = isMedia ? 'Add a valid media.src path to display this file.' : '';
+        mediaPlaceholder.hidden = !isMedia;
+    }
+    const caption = typeof media.caption === 'string' ? media.caption : '';
+    $('#p-media-caption').textContent = caption;
+    $('#p-media-caption').hidden = !isMedia || !caption.trim();
+    show('#sec-media', isMedia);
+
+    // summary / description
+    $('#p-summary-heading').textContent = isPoster ? 'Poster details' : isImage ? 'Description' : 'What happened';
     $('#p-summary').textContent = c.summary || '';
+    show('#sec-summary', !isMedia || !!c.summary);
     const sl = $('#p-summary-link');
     if (isUrl(src.url)) {
         sl.href = src.url;
@@ -155,19 +279,21 @@ function openCase(id) {
     const names = $('#p-names');
     names.replaceChildren();
     (c.names || []).forEach((nm) => names.append(el('li', null, nm.label || nm)));
+    $('#p-names-heading').textContent = isPoster
+        ? 'People listed on this poster'
+        : isImage ? 'People shown' : 'Remembered by name';
     show('#sec-names', (c.names || []).length > 0);
 
     // absence made literal: one solid white square per victim not named in this file.
     // If the record gives no explicit "unnamed" count, use total minus the names we hold.
     const slots = $('#p-slots');
     slots.replaceChildren();
-    const v = c.victims || {};
     const unnamed = Number.isFinite(v.unnamed)
         ? v.unnamed
         : Number.isFinite(v.total)
             ? Math.max(0, v.total - (c.names || []).length)
             : null;
-    const hasSlots = Number.isFinite(unnamed) && unnamed > 0;
+    const hasSlots = !isMedia && Number.isFinite(unnamed) && unnamed > 0;
     if (hasSlots) {
         const frag = document.createDocumentFragment();
         for (let i = 0; i < unnamed; i++) frag.append(document.createElement('i'));
@@ -179,9 +305,9 @@ function openCase(id) {
 
     // context and afterwards
     $('#p-context').textContent = r.context || '';
-    show('#sec-context', !!r.context);
+    show('#sec-context', !isMedia && !!r.context);
     $('#p-after').textContent = r.aftermath || '';
-    show('#sec-after', !!r.aftermath);
+    show('#sec-after', !isMedia && !!r.aftermath);
 
     // sources: the primary record first, then further reading
     const sources = $('#p-sources');
@@ -223,17 +349,18 @@ function openCase(id) {
 
 function startDwell(id) {
     clearTimeout(dwellTimer);
-    const bar = $('#dwell');
-    bar.style.setProperty('--dwell-ms', `${DWELL_MS}ms`);
-    bar.classList.remove('run', 'done');
-    void bar.offsetWidth; // restart the CSS animation
-    bar.classList.add('run');
+    const progress = $('#dwell-progress');
+    progress.style.setProperty('--dwell-ms', `${DWELL_MS}ms`);
+    progress.classList.remove('run', 'done');
+    void progress.offsetWidth; // restart the CSS animation
+    progress.classList.add('run');
     $('#dwell-text').textContent = 'Stay with this file for a few seconds and it counts as a visit.';
 
     dwellTimer = setTimeout(() => {
         if (openId === id && document.visibilityState === 'visible') {
             socket.emit('visit', id);
-            bar.classList.add('done');
+            progress.classList.remove('run');
+            progress.classList.add('done');
             $('#dwell-text').textContent = 'Counted. Everyone with the archive open sees this file brighten.';
         }
     }, DWELL_MS);
@@ -241,6 +368,7 @@ function startDwell(id) {
 
 $('#panel').addEventListener('close', () => {
     clearTimeout(dwellTimer);
+    $('#dwell-progress').classList.remove('run');
     openId = null;
 });
 
