@@ -1,5 +1,6 @@
 :root {
     --bg: #100f10;
+    --section-gutter: clamp(1rem, 4vw, 3rem);
     --ink: #e8e6dd;
     --muted: #8d8f8a;
     --rule: #2c2e2c;
@@ -156,8 +157,8 @@ body::after {
 }
 
 .hero,
-.gallery {
-    --section-gutter: clamp(1rem, 4vw, 3rem);
+.gallery,
+.map-section {
     width: min(100%, 1100px);
     margin-inline: auto;
     padding: var(--section-gutter);
@@ -176,6 +177,32 @@ body::after {
 .gallery {
     min-height: 100vh;
     min-height: 100svh;
+}
+
+.map-section {
+    min-height: 100vh;
+    min-height: 100svh;
+    border-top: 1px solid var(--rule);
+}
+
+@supports (animation-timeline: view()) {
+    .map-section .cd-data {
+        animation: map-section-enter linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 50%;
+    }
+}
+
+@keyframes map-section-enter {
+    from {
+        opacity: 0.4;
+        transform: translateY(2rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* ---------- global glitch, driven by --neglect ---------- */
@@ -432,7 +459,7 @@ h3 {
     cursor: grab;
     touch-action: none;
     user-select: none;
-    opacity: max(var(--m), 0.5);
+    opacity: max(var(--m), 0.8);
     transform: rotate(var(--pile-rotation));
     transition: opacity 0.8s linear, filter 0.8s linear, transform 0.15s ease;
 }
@@ -789,6 +816,265 @@ h3 {
     color: var(--muted);
 }
 
+/* ============================================================
+   MAP SECTION: hotspots of massacres and disappearances
+   Uses your variables: --ink --muted --rule --disk-edge --serif
+   --mono --label-ink --neglect. Everything is prefixed cd-
+   ============================================================ */
+.cd-data {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+}
+
+.cd-head {
+    padding: 1.75rem 0 2.25rem;
+    text-align: center;
+}
+
+.cd-data h2 {
+    margin: 0;
+    font-weight: 400;
+    font-size: clamp(2.2rem, 4vw, 3rem);
+    text-wrap: balance;
+    text-shadow:
+        calc(var(--neglect) * 3px) 0 rgba(255, 60, 60, 0.55),
+        calc(var(--neglect) * -3px) 0 rgba(60, 200, 255, 0.55);
+}
+
+.cd-lede {
+    max-width: 60ch;
+    margin: 0 auto 1.75rem;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #c9c7bd;
+    text-align: center;
+    text-wrap: pretty;
+}
+
+.cd-small {
+    width: 100%;
+    font-size: 0.95rem;
+    color: #cfcdc3;
+}
+
+.cd-data a {
+    color: var(--ink);
+}
+
+.cd-data button {
+    font: inherit;
+    color: var(--ink);
+    cursor: pointer;
+}
+
+.cd-data :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+}
+
+/* layer menu: same look as your .view-toggle */
+.cd-layers {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 2rem;
+}
+
+.cd-layer-options {
+    grid-column: 2;
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 100%;
+    justify-self: center;
+}
+
+.cd-layers button {
+    padding: 0.4rem 0.7rem;
+    background: transparent;
+    border: 1px solid var(--disk-edge);
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.cd-layers button + button {
+    border-left: 0;
+}
+
+.cd-layers button[aria-pressed="true"] {
+    color: var(--label-ink);
+    background: var(--ink);
+}
+
+.cd-layers {
+    margin: 0 0 1.5rem;
+}
+
+/* map + panel */
+.cd-explore {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 2rem;
+    align-items: center;
+}
+
+.cd-svg {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    height: auto;
+    overflow: visible;
+}
+
+.cd-dept {
+    fill: #141514;
+    stroke: var(--disk-edge);
+    stroke-width: 0.8;
+    stroke-linejoin: round;
+    cursor: pointer;
+    transition: fill 0.2s linear;
+}
+
+.cd-dept[data-active="true"] {
+    stroke: var(--ink);
+    stroke-width: 1.8;
+}
+
+.cd-dept:focus-visible {
+    stroke: var(--ink);
+    stroke-width: 2;
+    outline: none;
+}
+
+.cd-legend {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-top: 1rem;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.cd-bar {
+    display: block;
+    width: 5rem;
+    height: 0.6rem;
+}
+
+.cd-bar-m { background: linear-gradient(90deg, #2a1a1d, #99394a, #e0606f); }
+.cd-bar-d { background: linear-gradient(90deg, #18212e, #4474ad, #8fb8e8); }
+
+.cd-mapwrap[data-layer="massacres"] .cd-bar-d,
+.cd-mapwrap[data-layer="disappeared"] .cd-bar-m {
+    display: none;
+}
+
+/* detail panel */
+.cd-panel {
+    position: relative;
+    justify-self: center;
+    width: min(100%, 240px);
+    aspect-ratio: 1 / 1.04;
+    padding: 0;
+    background: var(--disk);
+    border: 1px solid var(--disk-edge);
+    border-radius: 3px;
+    clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+}
+
+.cd-panel-shutter {
+    position: absolute;
+    top: 0;
+    left: 22%;
+    width: 54%;
+    height: 24%;
+    background: var(--metal);
+    border-radius: 0 0 3px 3px;
+}
+
+.cd-panel-shutter::after {
+    content: "";
+    position: absolute;
+    top: 15%;
+    right: 12%;
+    width: 18%;
+    height: 70%;
+    background: #1a1b1a;
+}
+
+.cd-panel-label {
+    position: absolute;
+    top: 29%;
+    right: 9%;
+    bottom: 7%;
+    left: 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: auto;
+    padding: 0.55rem;
+    background: var(--label);
+    color: var(--label-ink);
+    text-align: left;
+}
+
+.cd-panel-label h3 {
+    margin: 0 0 0.3rem;
+    font-family: var(--serif);
+    font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+    font-weight: 400;
+    letter-spacing: normal;
+    text-transform: none;
+    color: var(--label-ink);
+}
+
+.cd-panel-label p {
+    margin: 0.35rem 0 0;
+    color: #41413c;
+    line-height: 1.25;
+}
+
+.cd-panel-label .cd-tag {
+    display: block;
+    margin-bottom: 0.15rem;
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #68675f;
+}
+
+.cd-panel-label .cd-value {
+    display: block;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    line-height: 1.25;
+}
+
+@media (max-width: 760px) {
+    .cd-layers {
+        grid-template-columns: 1fr;
+    }
+
+    .cd-layer-options {
+        grid-column: 1;
+    }
+
+    .cd-explore {
+        grid-template-columns: 1fr;
+    }
+
+    .cd-panel {
+        margin-inline: auto;
+    }
+}
+
 /* ---------- larger body text, full width, in every section except notes ---------- */
 .sec .summary,
 .sec p.body {
@@ -896,6 +1182,10 @@ h3 {
     }
 
     .floppy.pulse {
+        animation: none;
+    }
+
+    .map-section .cd-data {
         animation: none;
     }
 

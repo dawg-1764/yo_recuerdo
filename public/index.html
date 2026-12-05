@@ -5,6 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>yo_recuerdo</title>
+  <link rel="icon" type="image/png" href="/favicon/floppy.png">
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -45,6 +46,7 @@
     </div>
     <ul id="index" class="index"></ul>
   </main>
+  </section>
 
   <dialog id="panel" class="panel" aria-labelledby="p-title">
     <div class="case-progress" aria-hidden="true">
@@ -122,6 +124,41 @@
     </div>
   </dialog>
 
+  <section class="map-section" id="map-section" aria-label="Department map">
+  <section class="cd-data" id="data" aria-labelledby="cd-title">
+  <div class="cd-head">
+    <h2 id="cd-title" data-i18n="title"></h2>
+  </div>
+  <p class="cd-lede" data-i18n="lede"></p>
+
+  <div class="cd-layers" role="group" aria-label="Map layer">
+    <div class="cd-layer-options">
+      <button type="button" data-layer="massacres" aria-pressed="true" data-i18n="layerM"></button>
+      <button type="button" data-layer="disappeared" aria-pressed="false" data-i18n="layerD"></button>
+      <button type="button" data-layer="both" aria-pressed="false" data-i18n="layerB"></button>
+    </div>
+  </div>
+
+  <div class="cd-explore">
+    <div class="cd-mapwrap">
+      <svg id="cd-svg" class="cd-svg" viewBox="0 0 400 420" role="group" aria-label="Map of Guatemala" data-layer="massacres"></svg>
+      <div class="cd-legend" aria-hidden="true">
+        <span data-i18n="less"></span>
+        <i class="cd-bar cd-bar-m"></i><i class="cd-bar cd-bar-d"></i>
+        <span data-i18n="more"></span>
+      </div>
+    </div>
+    <aside id="cd-panel" class="cd-panel" aria-live="polite">
+      <div class="cd-panel-shutter" aria-hidden="true"></div>
+      <div id="cd-panel-content" class="cd-panel-label"></div>
+    </aside>
+  </div>
+
+  <p class="cd-small" data-i18n="note"></p>
+  <p class="cd-small"><a href="https://ciidhguatemala.org/tablero-desaparecidos-cai/" target="_blank" rel="noopener" data-i18n="link"></a></p>
+  <p class="cd-small" data-i18n="sources"></p>
+</section>
+
   <footer class="methods">
     <h3>Methods</h3>
     <p>
@@ -139,6 +176,7 @@
 
   <script src="/socket.io/socket.io.js"></script>
   <script src="app.js"></script>
+  <script src="map/map.js"></script>
 </body>
 
 </html>
