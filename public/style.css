@@ -21,7 +21,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-snap-type: y mandatory;
+    scroll-snap-type: y proximity;
 }
 
 body {
@@ -163,7 +163,6 @@ body::after {
     margin-inline: auto;
     padding: var(--section-gutter);
     scroll-snap-align: start;
-    scroll-snap-stop: always;
 }
 
 .hero {
@@ -182,7 +181,6 @@ body::after {
 .map-section {
     min-height: 100vh;
     min-height: 100svh;
-    border-top: 1px solid var(--rule);
 }
 
 @supports (animation-timeline: view()) {
@@ -842,7 +840,6 @@ h3 {
 .cd-data {
     margin-top: 4rem;
     padding-top: 1.5rem;
-    border-top: 1px solid var(--rule);
 }
 
 .cd-head {
