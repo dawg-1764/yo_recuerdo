@@ -161,13 +161,15 @@ function build() {
     built = true;
 }
 
+const viewHint = $('#view-hint');
+const galleryHint = viewHint.textContent;
+
 $('#view-toggle').addEventListener('click', (event) => {
     pileMode = !pileMode;
     $('#index').classList.toggle('pile', pileMode);
     event.currentTarget.setAttribute('aria-pressed', String(pileMode));
-    event.currentTarget.title = pileMode
-        ? 'Drag disks to rearrange; double-click to open; click here for gallery view'
-        : 'Switch to pile view for dragging; click a disk to open it';
+    viewHint.textContent = pileMode ? viewHint.dataset.pileHint : galleryHint;
+    event.currentTarget.title = viewHint.textContent;
 });
 
 // ---------- fade state, once per second ----------

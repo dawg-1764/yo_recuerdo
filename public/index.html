@@ -32,25 +32,23 @@
   </header>
 
   <section class="gallery" id="gallery" aria-label="Case gallery">
-  <main>
-    <div class="gallery-tools">
-      <button
-        id="view-toggle"
-        class="view-toggle"
-        type="button"
-        aria-controls="index"
-        aria-label="Pile view"
-        aria-pressed="false"
-        title="Switch to the draggable pile view"
-      >Pile view</button>
-    </div>
-    <ul id="index" class="index"></ul>
-  </main>
+    <main>
+      <div class="gallery-tools">
+        <p id="view-hint" class="view-hint" aria-live="polite"
+          data-pile-hint="Drag disks to rearrange them. Double-click a disk to inspect its file.">Click a disk to inspect its file.</p>
+        <button id="view-toggle" class="view-toggle" type="button" aria-controls="index" aria-label="Pile view"
+          aria-pressed="false" title="Switch to the draggable pile view">Pile view</button>
+      </div>
+      <ul id="index" class="index"></ul>
+    </main>
   </section>
 
   <dialog id="panel" class="panel" aria-labelledby="p-title">
     <div class="case-progress" aria-hidden="true">
       <span class="case-progress-fill" id="dwell-progress"></span>
+    </div>
+    <div class="dwell-wrap">
+      <p class="small" id="dwell-text">Stay with this file for a few seconds and it counts as a visit.</p>
     </div>
     <form method="dialog" class="panel-close">
       <button aria-label="Close case file">Close</button>
@@ -119,59 +117,81 @@
       <ul id="p-notes" class="small notes"></ul>
     </section>
 
-    <div class="dwell-wrap">
-      <p class="small" id="dwell-text">Stay with this file for a few seconds and it counts as a visit.</p>
-    </div>
   </dialog>
 
   <section class="map-section" id="map-section" aria-label="Department map">
-  <section class="cd-data" id="data" aria-labelledby="cd-title">
-  <div class="cd-head">
-    <h2 id="cd-title" data-i18n="title"></h2>
-  </div>
-  <p class="cd-lede" data-i18n="lede"></p>
-
-  <div class="cd-layers" role="group" aria-label="Map layer">
-    <div class="cd-layer-options">
-      <button type="button" data-layer="massacres" aria-pressed="true" data-i18n="layerM"></button>
-      <button type="button" data-layer="disappeared" aria-pressed="false" data-i18n="layerD"></button>
-      <button type="button" data-layer="both" aria-pressed="false" data-i18n="layerB"></button>
-    </div>
-  </div>
-
-  <div class="cd-explore">
-    <div class="cd-mapwrap">
-      <svg id="cd-svg" class="cd-svg" viewBox="0 0 400 420" role="group" aria-label="Map of Guatemala" data-layer="massacres"></svg>
-      <div class="cd-legend" aria-hidden="true">
-        <span data-i18n="less"></span>
-        <i class="cd-bar cd-bar-m"></i><i class="cd-bar cd-bar-d"></i>
-        <span data-i18n="more"></span>
+    <section class="cd-data" id="data" aria-labelledby="cd-title"
+      data-hint-en="Select a department to see its documented figures."
+      data-hint-es="Seleccione un departamento para ver sus cifras documentadas."
+      data-load-error-en="The map could not be loaded. Serve the site from a web server (not file://) and check that /map/geoBoundaries-GTM-ADM1.geojson is available."
+      data-load-error-es="No se pudo cargar el mapa. Sirva el sitio desde un servidor web (no file://) y verifique que /map/geoBoundaries-GTM-ADM1.geojson esté disponible."
+      data-m-singular-en="documented massacre" data-m-singular-es="masacre documentada"
+      data-m-plural-en="documented massacres" data-m-plural-es="masacres documentadas"
+      data-d-singular-en="documented disappearance" data-d-singular-es="desaparición documentada"
+      data-d-plural-en="documented disappearances" data-d-plural-es="desapariciones documentadas"
+      data-m0-en="No department massacre count available."
+      data-m0-es="No hay cifra departamental de masacres."
+      data-d0-en="No department disappearance count available."
+      data-d0-es="No hay cifra departamental de desapariciones.">
+      <div class="cd-head">
+        <h2 id="cd-title" data-es="Dónde ocurrió">Where it happened</h2>
       </div>
-    </div>
-    <aside id="cd-panel" class="cd-panel" aria-live="polite">
-      <div class="cd-panel-shutter" aria-hidden="true"></div>
-      <div id="cd-panel-content" class="cd-panel-label"></div>
-    </aside>
-  </div>
+      <p class="cd-lede"
+        data-es="Los colores de cada departamento reflejan las cifras documentadas de masacres y desapariciones para la capa seleccionada. Seleccione un departamento para ver sus cifras.">
+        Department colors reflect the documented massacre and disappearance counts for the selected layer. Select a
+        department to see its figures.
+      </p>
 
-  <p class="cd-small" data-i18n="note"></p>
-  <p class="cd-small"><a href="https://ciidhguatemala.org/tablero-desaparecidos-cai/" target="_blank" rel="noopener" data-i18n="link"></a></p>
-  <p class="cd-small" data-i18n="sources"></p>
-</section>
+      <div class="cd-layers" role="group" aria-label="Map layer">
+        <div class="cd-layer-options">
+          <button type="button" data-layer="massacres" aria-pressed="true" data-es="Masacres">Massacres</button>
+          <button type="button" data-layer="disappeared" aria-pressed="false" data-es="Desapariciones">Disappearances</button>
+          <button type="button" data-layer="both" aria-pressed="false" data-es="Ambas">Both</button>
+        </div>
+      </div>
 
-  <footer class="methods">
-    <h3>Methods</h3>
-    <p>
-      Case files draw on the <a href="https://remhi.org.gt/bd/buscar_masacre.php" target="_blank" rel="noopener">REMHI
-        database</a> (ODHAG, 1998),
-      the <a href="https://ciidhguatemala.org/memoria-historica-2/" target="_blank" rel="noopener">CEH report</a> (1999)
-      and
-      <a href="https://www.corteidh.or.cr/" target="_blank" rel="noopener">Inter-American Court</a> judgments. Each file
-      names the source of its figures and
-      notes where sources disagree. Opacity is computed from the time since a file
-      was last attended to. It never falls below 15%.
-    </p>
-  </footer>
+      <div class="cd-explore">
+        <div class="cd-mapwrap">
+          <svg id="cd-svg" class="cd-svg" viewBox="0 0 400 420" role="group" aria-label="Map of Guatemala"
+            data-layer="massacres"></svg>
+          <div class="cd-legend" aria-hidden="true">
+            <span data-es="Menos">Fewer</span>
+            <i class="cd-bar cd-bar-m"></i><i class="cd-bar cd-bar-d"></i>
+            <span data-es="Más">More</span>
+          </div>
+        </div>
+        <aside id="cd-panel" class="cd-panel" aria-live="polite">
+          <div class="cd-panel-shutter" aria-hidden="true"></div>
+          <div id="cd-panel-content" class="cd-panel-label"></div>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="methods">
+      <h3>Methods</h3>
+      <p>
+        Case files draw on the <a href="https://remhi.org.gt/bd/buscar_masacre.php" target="_blank" rel="noopener">REMHI
+          database</a> (ODHAG, 1998),
+        the <a href="https://ciidhguatemala.org/memoria-historica-2/" target="_blank" rel="noopener">CEH report</a>
+        (1999)
+        and
+        <a href="https://www.corteidh.or.cr/" target="_blank" rel="noopener">Inter-American Court</a> judgments. Each
+        file
+        names the source of its figures and
+        notes where sources disagree. Opacity is computed from the time since a file
+        was last attended to. It never falls below 15%.
+      </p>
+      <p>
+        Map data: Massacre totals use the CEH's department-level figures in
+        <a href="https://plazapublica.com.gt/sites/default/files/tomo_5_conclusiones_y_recomendaciones.pdf"
+          target="_blank" rel="noopener">Guatemala: Memory of Silence, Volume 5: Conclusions and Recommendations (PDF)</a>.
+        Disappearance totals use the department counts entered from the database; case records are available in the
+        <a href="https://ciidhguatemala.org/tablero-desaparecidos-cai/" target="_blank" rel="noopener">CiiDH dashboard</a>.
+        Department boundaries are from <a
+          href="https://www.geoboundaries.org/countryDownloads?q=Guatemala&amp;version=nightly&amp;level=ADM1"
+          target="_blank" rel="noopener">geoBoundaries</a> (simplified).
+      </p>
+    </footer>
   </section>
 
   <script src="/socket.io/socket.io.js"></script>
