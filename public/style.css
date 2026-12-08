@@ -11,7 +11,7 @@
     --label-ink: #151615;
     --neglect: 0;
     /* 0..1, set by client.js */
-    --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    --mono: "Courier Prime", "Courier New", monospace;
     --serif: Georgia, "Times New Roman", serif;
 }
 
@@ -230,7 +230,7 @@ body::after {
 
 .masthead h1 {
     font-size: clamp(2rem, 6vw, 3.5rem);
-    margin: 0.2em 0;
+    margin: 0.2em 0 0.35em;
     text-wrap: balance;
     text-align: center;
     animation: jitter calc(7s - var(--neglect) * 5s) steps(1) infinite;
@@ -269,11 +269,18 @@ h3 {
 }
 
 .lede {
-    max-width: none;
-    font-size: 1.15rem;
+    max-width: 60ch;
+    margin: 0 auto 1rem;
+    font-size: 1rem;
     line-height: 1.7;
     color: #c9c7bd;
+    text-align: center;
     text-wrap: pretty;
+}
+
+.hero .lede {
+    margin-bottom: 1.75rem;
+    font-size: 1.15rem;
 }
 
 /* ---------- quote under the intro: switches language at title glitches ---------- */
@@ -410,12 +417,13 @@ h3 {
     padding: 0;
     margin: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr));
+    gap: clamp(1rem, 3vw, 1.5rem);
 }
 
 .gallery-tools {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
@@ -460,9 +468,10 @@ h3 {
     position: relative;
     display: block;
     width: calc(100% + var(--section-gutter) + var(--section-gutter));
-    height: clamp(30rem, 75vh, 52rem);
+    height: max(75vh, 30rem);
+    height: max(75svh, 30rem);
     margin-left: calc(0px - var(--section-gutter));
-    background: radial-gradient(ellipse at center, #1d1719, var(--bg) 72%);
+    background: transparent;
     isolation: isolate;
 }
 
@@ -585,6 +594,7 @@ h3 {
 .panel {
     width: min(900px, 94vw);
     max-height: 90vh;
+    max-height: 90svh;
     margin: auto;
     overflow: auto;
     background: #141514;
@@ -697,6 +707,8 @@ h3 {
     padding-top: 1rem;
     max-width: none;
     color: #b6b4aa;
+    font-size: 0.9rem;
+    line-height: 1.6;
 }
 
 .methods p {
@@ -745,6 +757,7 @@ h3 {
     display: block;
     max-width: 100%;
     max-height: 70vh;
+    max-height: 70svh;
     margin: 0 auto;
     object-fit: contain;
 }
@@ -838,29 +851,58 @@ h3 {
    --mono --label-ink --neglect. Everything is prefixed cd-
    ============================================================ */
 .cd-data {
-    margin-top: 4rem;
-    padding-top: 1.5rem;
+    margin-top: 2rem;
+    padding-top: 0.75rem;
 }
 
 .cd-head {
-    padding: 1.75rem 0 2.25rem;
+    padding: 0.75rem 0 1.25rem;
     text-align: center;
 }
 
 .cd-data h2 {
     margin: 0;
-    font-size: clamp(2.2rem, 4vw, 3rem);
+    font-size: clamp(2rem, 4vw, 2.7rem);
     text-wrap: balance;
 }
 
-.cd-lede {
-    max-width: 60ch;
-    margin: 0 auto 1.75rem;
-    font-size: 1.1rem;
-    line-height: 1.7;
-    color: #c9c7bd;
+.cd-totals {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 28rem;
+    gap: 0.4rem 1rem;
+    margin: 0.75rem auto 0;
     text-align: center;
-    text-wrap: pretty;
+}
+
+.cd-totals-label {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.cd-total {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    margin: 0;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.cd-total strong {
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+    font-weight: 400;
+    letter-spacing: normal;
 }
 
 .cd-small {
@@ -919,21 +961,21 @@ h3 {
 }
 
 .cd-layers {
-    margin: 0 0 1.5rem;
+    margin: 0 0 0.75rem;
 }
 
 /* map + panel */
 .cd-explore {
     display: grid;
     grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
-    gap: 2rem;
+    gap: 1.25rem;
     align-items: center;
 }
 
 .cd-svg {
     display: block;
     width: 100%;
-    max-width: 480px;
+    max-width: 400px;
     margin: 0 auto;
     height: auto;
     overflow: visible;
@@ -962,10 +1004,10 @@ h3 {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0.6rem;
-    margin-top: 1rem;
+    gap: 0.45rem;
+    margin-top: 0.75rem;
     font-family: var(--mono);
-    font-size: 0.72rem;
+    font-size: 0.65rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--muted);
@@ -973,8 +1015,8 @@ h3 {
 
 .cd-bar {
     display: block;
-    width: 5rem;
-    height: 0.6rem;
+    width: 4rem;
+    height: 0.5rem;
 }
 
 .cd-bar-m { background: linear-gradient(90deg, #2a1a1d, #99394a, #e0606f); }
@@ -989,7 +1031,7 @@ h3 {
 .cd-panel {
     position: relative;
     justify-self: center;
-    width: min(100%, 240px);
+    width: min(100%, 220px);
     aspect-ratio: 1 / 1.04;
     padding: 0;
     background: var(--disk);
@@ -1078,6 +1120,7 @@ h3 {
 
     .cd-explore {
         grid-template-columns: 1fr;
+        gap: 1rem;
     }
 
     .cd-panel {

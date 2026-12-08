@@ -46,8 +46,8 @@
     let geo = null, project = null;
     const view = { w: 400, h: 420 };
 
-    const state = { lang: "en", layer: "massacres", selected: null, hover: null };
-    const text = (key) => root.dataset[`${key}${state.lang === "es" ? "Es" : "En"}`];
+    const state = { layer: "massacres", selected: null, hover: null };
+    const hint = $("#cd-panel-hint").textContent;
     const polygonsOf = (geometry) =>
         geometry.type === "Polygon" ? [geometry.coordinates] : geometry.coordinates;
 
@@ -102,6 +102,15 @@
     const disappearanceCounts = new Map(
         DEPTS.map((department) => [department.id, parseDisappearanceCount(department)])
     );
+    const massacreTotal = DEPTS.reduce(
+        (total, department) => total + (Number.isFinite(department.massacres) ? department.massacres : 0),
+        0
+    );
+    const disappearanceTotal = 6124;
+    const formatTotal = (total) => new Intl.NumberFormat("en").format(total);
+    $("#cd-total-massacres").textContent = formatTotal(massacreTotal);
+    $("#cd-total-disappearances").textContent = formatTotal(disappearanceTotal);
+
     const maxM = Math.max(...DEPTS.map((d) => d.massacres || 0));
     const maxD = Math.max(...disappearanceCounts.values());
     const intensityM = (d) => (d.massacres ? d.massacres / maxM : 0);
@@ -179,7 +188,7 @@
         const d = departmentsById.get(activeId);
         if (!d) {
             const p = document.createElement("p");
-            p.textContent = text("hint");
+            p.textContent = hint;
             panel.append(p);
             return;
         }
@@ -197,28 +206,18 @@
             p.append(s, value);
             panel.append(p);
         };
-        const countLabel = (count, prefix) =>
-            `${count} ${text(`${prefix}${count === 1 ? "Singular" : "Plural"}`)}`;
         if (state.layer !== "disappeared") {
-            const massacreCount = Number.isFinite(d.massacres)
-                ? countLabel(d.massacres, "m")
-                : text("m0");
+            const massacreCount = Number.isFinite(d.massacres) ? String(d.massacres) : "—";
             addMetric(root.querySelector('[data-layer="massacres"]').textContent, massacreCount);
         }
         if (state.layer !== "massacres") {
             const count = disappearanceCounts.get(d.id);
-            const disappearance = count == null
-                ? text("d0")
-                : countLabel(count, "d");
+            const disappearance = count == null ? "—" : String(count);
             addMetric(root.querySelector('[data-layer="disappeared"]').textContent, disappearance);
         }
     }
 
-    function renderText() {
-        root.querySelectorAll("[data-es]").forEach((node) => {
-            node.dataset.en ??= node.textContent;
-            node.textContent = node.dataset[state.lang] || node.dataset.en;
-        });
+    function renderMapState() {
         root.querySelectorAll(".cd-layers button").forEach((b) =>
             b.setAttribute("aria-pressed", String(b.dataset.layer === state.layer)));
         $("#cd-svg").dataset.layer = state.layer;
@@ -228,11 +227,11 @@
             h.setAttribute("aria-pressed", String(h.dataset.id === state.selected)));
     }
 
-    function select(id) { state.selected = id; state.hover = null; renderText(); renderPanel(); }
+    function select(id) { state.selected = id; state.hover = null; renderMapState(); renderPanel(); }
     function preview(id) { state.hover = id; renderPanel(); }
 
     root.querySelectorAll(".cd-layers button").forEach((b) =>
-        b.addEventListener("click", () => { state.layer = b.dataset.layer; renderText(); renderPanel(); }));
+        b.addEventListener("click", () => { state.layer = b.dataset.layer; renderMapState(); renderPanel(); }));
 
     fetch(GEO_URL)
         .then((r) => {
@@ -243,11 +242,10 @@
             geo = fc;
             setupProjection(fc);
             buildMap();
-            renderText();
+            renderMapState();
             renderPanel();
         })
-        .catch(() => {
-            renderText();
-            $("#cd-panel-content").textContent = text("loadError");
+        .catch((error) => {
+            console.error("Could not load the department map.", error);
         });
 })();

@@ -131,13 +131,10 @@ function build() {
         const b = el('button', 'floppy');
         b.type = 'button';
         b.dataset.id = c.id;
-        // Screen readers get the full information regardless of visual fade.
-        b.setAttribute('aria-label', `${fileTypeLabel(fileType(c))}: ${c.title}. ${placeLine(c)}. ${dateLine(c)}.`);
 
         const shutter = el('span', 'shutter');
         shutter.setAttribute('aria-hidden', 'true');
         const label = el('span', 'label');
-        label.setAttribute('aria-hidden', 'true');
         const cardType = fileType(c) === 'missing-persons-poster'
             ? 'Missing poster'
             : fileTypeLabel(fileType(c));
