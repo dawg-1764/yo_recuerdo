@@ -71,6 +71,69 @@ function setupHistoryFloppy() {
 }
 setupHistoryFloppy();
 
+function setupPoemHoverTranslation() {
+    const poem = document.querySelector('.poem-text');
+    if (!poem) return;
+
+    let touchHideTimer;
+    let activeLine = null;
+    poem.querySelectorAll('.poem-line').forEach((line) => {
+        line.dataset.spanish = line.textContent;
+    });
+
+    function showTranslation(line) {
+        if (activeLine !== line) {
+            if (activeLine) {
+                activeLine.textContent = activeLine.dataset.spanish;
+                activeLine.classList.remove('is-translated');
+            }
+            activeLine = line;
+            activeLine.textContent = activeLine.dataset.translation;
+            activeLine.classList.add('is-translated');
+        }
+    }
+
+    function hideTranslation() {
+        if (activeLine) {
+            activeLine.textContent = activeLine.dataset.spanish;
+            activeLine.classList.remove('is-translated');
+        }
+        activeLine = null;
+    }
+
+    function lineAtTarget(target) {
+        if (!(target instanceof Element)) return null;
+        const line = target.closest('.poem-line');
+        return line && poem.contains(line) ? line : null;
+    }
+
+    poem.addEventListener('pointermove', (event) => {
+        if (event.pointerType === 'touch') return;
+        window.clearTimeout(touchHideTimer);
+        const line = lineAtTarget(event.target);
+        if (line) {
+            showTranslation(line);
+        }
+    });
+
+    poem.addEventListener('pointerleave', (event) => {
+        if (event.pointerType !== 'touch') hideTranslation();
+    });
+
+    poem.addEventListener('pointerdown', (event) => {
+        if (event.pointerType !== 'touch') return;
+        const line = lineAtTarget(event.target);
+        if (!line) {
+            return;
+        }
+
+        window.clearTimeout(touchHideTimer);
+        showTranslation(line);
+        touchHideTimer = window.setTimeout(hideTranslation, 3000);
+    });
+}
+setupPoemHoverTranslation();
+
 function el(tag, cls, text) {
     const n = document.createElement(tag);
     if (cls) n.className = cls;
