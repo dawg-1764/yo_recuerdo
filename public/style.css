@@ -157,8 +157,11 @@ body::after {
 }
 
 .hero,
+.history-section,
 .gallery,
-.map-section {
+.map-section,
+.epigraph-section,
+.methods {
     width: min(100%, 1100px);
     margin-inline: auto;
     padding: var(--section-gutter);
@@ -183,24 +186,24 @@ body::after {
     min-height: 100svh;
 }
 
-@supports (animation-timeline: view()) {
-    .map-section .cd-data {
-        animation: map-section-enter linear both;
-        animation-timeline: view();
-        animation-range: entry 0% entry 100%;
-    }
+.epigraph-section {
+    margin-block: clamp(2rem, 6vh, 5rem);
 }
 
-@keyframes map-section-enter {
-    from {
-        opacity: 0.4;
-        transform: translateY(2rem);
-    }
+.scroll-reveal-ready .scroll-reveal:not(.scroll-revealed) {
+    opacity: 0;
+    transform: translateY(1rem);
+}
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.scroll-reveal-ready .scroll-reveal {
+    transition:
+        opacity 450ms ease-out,
+        transform 450ms ease-out;
+}
+
+.scroll-reveal-ready .scroll-revealed {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 /* ---------- global glitch, driven by --neglect ---------- */
@@ -278,49 +281,81 @@ h3 {
     text-wrap: pretty;
 }
 
-.hero .lede {
-    margin-bottom: 1.75rem;
-    font-size: 1.15rem;
+/* ---------- poem in the intro ---------- */
+.quote {
+    align-self: center;
+    width: min(100%, 34rem);
+    margin: 0;
+    padding: 1rem 1rem 1rem 1.25rem;
+    border-left: 1px solid var(--disk-edge);
+    text-align: left;
 }
 
-/* ---------- quote under the intro: switches language at title glitches ---------- */
-.quote {
+.quote .poem-text {
+    margin: 0;
+    font-size: clamp(0.95rem, 1.35vw, 1.1rem);
+    line-height: 1.5;
+    text-wrap: pretty;
+    font-style: italic;
+}
+
+.quote .attrib {
+    margin: 1rem 0 0;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-align: left;
+}
+
+.epigraph {
     display: grid;
     grid-template-areas:
         "quote"
         "attribution";
+    width: 100%;
     margin: 0;
     padding: 1.25rem 0;
+    color: var(--muted);
     text-align: center;
+    animation: flicker calc(12s - var(--neglect) * 7s) steps(1, end) infinite;
 }
 
-.quote p {
+.epigraph p {
     grid-area: quote;
-    margin: 0 0 0.6rem;
+    margin: 0;
     font-size: clamp(1.4rem, 3.6vw, 2.2rem);
-    line-height: 1.25;
+    font-style: normal;
     font-weight: 400;
+    line-height: 1.25;
     text-wrap: balance;
     white-space: nowrap;
-    visibility: hidden;
     text-shadow:
         calc(var(--neglect) * 3px) 0 rgba(255, 60, 60, 0.55),
         calc(var(--neglect) * -3px) 0 rgba(60, 200, 255, 0.55);
     animation:
-        quote-toggle-es calc(14s - var(--neglect) * 10s) steps(1) infinite,
-        quote-glitch calc(7s - var(--neglect) * 5s) steps(1) infinite;
+        epigraph-toggle-es calc(14s - var(--neglect) * 10s) steps(1) infinite,
+        epigraph-glitch calc(7s - var(--neglect) * 5s) steps(1) infinite;
 }
 
-.quote .es {
+.epigraph .es {
     visibility: visible;
 }
 
-.quote .en {
-    animation-name: quote-toggle-en, quote-glitch;
+.epigraph .en {
+    animation-name: epigraph-toggle-en, epigraph-glitch;
 }
 
-/* Two title-jitter cycles per toggle keep each language until the next glitch. */
-@keyframes quote-toggle-es {
+.epigraph .attrib {
+    grid-area: attribution;
+    margin-top: 1rem;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+@keyframes epigraph-toggle-es {
     0%,
     45% {
         visibility: visible;
@@ -337,7 +372,7 @@ h3 {
     }
 }
 
-@keyframes quote-toggle-en {
+@keyframes epigraph-toggle-en {
     0%,
     45% {
         visibility: hidden;
@@ -354,7 +389,7 @@ h3 {
     }
 }
 
-@keyframes quote-glitch {
+@keyframes epigraph-glitch {
     0%,
     90%,
     100% {
@@ -372,14 +407,143 @@ h3 {
     }
 }
 
-.quote .attrib {
-    grid-area: attribution;
-    margin-top: 1rem;
+.history-floppy {
+    display: block;
+    width: min(100%, 32rem);
+    margin-inline: auto;
+    padding: 0;
+    color: var(--label-ink);
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    perspective: 1000px;
+    text-align: left;
+}
+
+.history-floppy:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 6px;
+}
+
+.history-title {
+    margin: 0 0 1.75rem;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 400;
+    text-align: center;
+    text-transform: none;
+    animation: epigraph-glitch calc(7s - var(--neglect) * 5s) steps(1, end) infinite;
+}
+
+.history-floppy-inner {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    transform-style: preserve-3d;
+    transition: transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.history-floppy.is-flipped .history-floppy-inner {
+    transform: rotateY(180deg);
+}
+
+.history-floppy-face {
+    position: absolute;
+    inset: 0;
+    display: block;
+    overflow: hidden;
+    background: var(--disk);
+    border: 1px solid var(--disk-edge);
+    border-radius: 3px;
+    clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.history-floppy-back {
+    transform: rotateY(180deg);
+}
+
+.history-floppy-shutter {
+    position: absolute;
+    top: 0;
+    left: 22%;
+    width: 54%;
+    height: 25%;
+    background: var(--metal);
+    border-radius: 0 0 3px 3px;
+}
+
+.history-floppy-shutter::after {
+    position: absolute;
+    top: 15%;
+    right: 12%;
+    width: 18%;
+    height: 70%;
+    background: #1a1b1a;
+    content: "";
+}
+
+.history-floppy-label {
+    position: absolute;
+    inset: 28% 8% 7%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: clamp(1rem, 3vw, 2rem);
+    background: var(--label);
+    text-align: center;
+}
+
+.history-floppy-title {
+    display: block;
+    color: var(--label-ink);
+    font-family: var(--serif);
+    font-size: clamp(1.2rem, 2.3vw, 1.55rem);
+    font-weight: 400;
+    line-height: 1.25;
+}
+
+.history-floppy-copy {
+    display: block;
+    max-width: 54ch;
+    color: var(--label-ink);
+    font-family: var(--serif);
+    font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+    line-height: 1.65;
+}
+
+.history-floppy-hint {
+    display: block;
+    color: #555;
     font-family: var(--mono);
-    font-size: 0.72rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--muted);
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+}
+
+@media (max-width: 600px) {
+    .history-floppy-label {
+        inset: 19% 5% 5%;
+        gap: 0.45rem;
+        padding: 0.65rem;
+    }
+
+    .history-floppy-title {
+        font-size: clamp(1rem, 5vw, 1.2rem);
+    }
+
+    .history-floppy-copy {
+        font-size: 0.75rem;
+        line-height: 1.35;
+    }
+
+    .history-floppy-hint {
+        font-size: 0.58rem;
+    }
 }
 
 /* brief dips in brightness; they deepen as neglect rises */
@@ -556,24 +720,39 @@ h3 {
     background: var(--label);
     text-align: left;
     overflow: hidden;
+    min-width: 0;
 }
 
 .floppy .label .code {
     color: #555;
     font-size: 0.65rem;
+    line-height: 1.2;
 }
 
 .floppy .label .name {
     font-family: var(--serif);
     font-size: 1rem;
     line-height: 1.15;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
 }
 
 .floppy .label .meta {
     margin-top: auto;
     font-family: var(--mono);
     font-size: 0.68rem;
+    line-height: 1.25;
     color: #444;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
 }
 
 .floppy.pulse {
@@ -702,7 +881,7 @@ h3 {
 }
 
 .methods {
-    margin-top: 4rem;
+    margin-top: 0;
     border-top: 1px solid var(--rule);
     padding-top: 1rem;
     max-width: none;
@@ -1109,6 +1288,12 @@ h3 {
     line-height: 1.25;
 }
 
+@media (max-width: 1050px) {
+    .epigraph p {
+        white-space: normal;
+    }
+}
+
 @media (max-width: 760px) {
     .cd-layers {
         grid-template-columns: 1fr;
@@ -1206,12 +1391,6 @@ h3 {
     }
 }
 
-@media (max-width: 1050px) {
-    .quote p {
-        white-space: normal;
-    }
-}
-
 @media (prefers-reduced-motion: reduce) {
 
     html {
@@ -1220,7 +1399,9 @@ h3 {
     }
 
     .masthead h1,
-    .quote p,
+    .history-title,
+    .epigraph,
+    .epigraph p,
     body::before,
     body::after {
         animation: none;
@@ -1238,8 +1419,8 @@ h3 {
         animation: none;
     }
 
-    .map-section .cd-data {
-        animation: none;
+    .history-floppy-inner {
+        transition: none;
     }
 
     .case-progress-fill.run {
@@ -1250,5 +1431,11 @@ h3 {
 
     .case-progress-fill.done {
         opacity: 1;
+    }
+
+    .scroll-reveal-ready .scroll-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
     }
 }

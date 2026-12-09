@@ -24,6 +24,53 @@ const $ = (sel) => document.querySelector(sel);
 const serverNow = () => Date.now() + offset;
 const fade = (t) => Math.max(floor, 1 - (serverNow() - t) / (decayDays * 86400000));
 
+function setupScrollReveals() {
+    const targets = document.querySelectorAll(
+        '.hero, .history-section, .gallery, .map-section, .epigraph-section, .methods'
+    );
+    if (!targets.length ||
+        !('IntersectionObserver' in window) ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+    }
+
+    targets.forEach((target) => target.classList.add('scroll-reveal'));
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('scroll-revealed');
+            currentObserver.unobserve(entry.target);
+        });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+
+    document.documentElement.classList.add('scroll-reveal-ready');
+    targets.forEach((target) => observer.observe(target));
+}
+setupScrollReveals();
+
+function setupHistoryFloppy() {
+    const floppy = document.querySelector('.history-floppy');
+    if (!floppy) return;
+
+    const front = floppy.querySelector('.history-floppy-front');
+    const back = floppy.querySelector('.history-floppy-back');
+    if (!front || !back) return;
+
+    floppy.addEventListener('click', () => {
+        const isFlipped = floppy.classList.toggle('is-flipped');
+        floppy.setAttribute('aria-pressed', String(isFlipped));
+        floppy.setAttribute(
+            'aria-label',
+            isFlipped
+                ? 'The conflict and this archive. Flip back to read about the period before the conflict.'
+                : 'Before the conflict. Flip to read about the conflict and this archive.'
+        );
+        front.setAttribute('aria-hidden', String(isFlipped));
+        back.setAttribute('aria-hidden', String(!isFlipped));
+    });
+}
+setupHistoryFloppy();
+
 function el(tag, cls, text) {
     const n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -139,7 +186,7 @@ function build() {
             ? 'Missing poster'
             : fileTypeLabel(fileType(c));
         label.append(
-            el('span', 'code', `${cardType} \u00b7 ${c.code}`),
+            el('span', 'code', cardType),
             el('span', 'name', c.title),
             el('span', 'meta', `${placeLine(c)} \u00b7 ${dateLine(c)}`)
         );
@@ -218,7 +265,6 @@ function openCase(id) {
     const isMedia = isImage || isPoster;
 
     // header
-    $('#p-code').textContent = c.code;
     $('#p-type').textContent = fileTypeLabel(type);
     $('#p-title').textContent = c.title;
     $('#p-where').textContent = placeLine(c);

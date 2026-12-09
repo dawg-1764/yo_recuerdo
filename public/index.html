@@ -17,20 +17,58 @@
 
   <header id="intro" class="masthead hero">
     <h1>yo_recuerdo</h1>
-    <p class="lede">
-      The Guatemalan internal armed conflict (1960–1996) was one of the longest and most violent in Latin American
-      history. During this period, the army (backed by foreign powers like the US) waged a counterinsurgency campaign
-      against leftist guerrillas, yet in their excuse to hunt them down they carried out a genocidal rampage against
-      indigenous communities. This archive presents case files for 626 massacres, drawn from the REMHI database, the CEH
-      report, and Inter-American Court judgments.
-    </p>
-
-    <blockquote class="quote">
-      <p class="es" lang="es">Un pueblo que olvida su historia está condenado a repetirla</p>
-      <p class="en" lang="en">Those who cannot remember the past are condemned to repeat it</p>
-      <footer class="attrib">George Santayana</footer>
+    <blockquote class="quote poem">
+      <p class="poem-text" lang="es">
+        Despierta.<br>
+        Entreabre<br>
+        los vidriosos ojos triangulares.<br>
+        Giran sensuales sin agilidad sus numerosos ejes<br>
+        y apoyada<br>
+        sobre su anillo predilecto<br>
+        suelta de golpe su poderío bíblico,<br>
+        tritura y se traga la eterna primavera.<br><br>
+        Es Efraín Ríos Montt, el General, esa Boa Anaconda<br>
+        que envuelve y comprime con pegajosa intimidad<br>
+        a Guatemala.
+      </p>
+      <footer class="attrib">Roberto Sosa · Honduran author</footer>
     </blockquote>
   </header>
+
+  <section id="historical-context" class="history-section" aria-labelledby="history-title">
+    <h2 id="history-title" class="history-title">Historical context</h2>
+    <button class="history-floppy" type="button" aria-pressed="false"
+      aria-label="Before the conflict. Flip to read about the conflict and this archive.">
+      <span class="history-floppy-inner">
+        <span class="history-floppy-face history-floppy-front">
+          <span class="history-floppy-shutter" aria-hidden="true"></span>
+          <span class="history-floppy-label">
+            <span class="history-floppy-title" role="heading" aria-level="3">Before the conflict</span>
+            <span class="history-floppy-copy" role="paragraph">
+              Land and power were concentrated among a small elite; Indigenous communities faced dispossession and
+              exclusion. In 1954, a U.S.-backed coup overthrew President Jacobo Árbenz after his government
+              introduced land reform. Military governments tightened repression. A 1960 uprising by junior officers
+              marked the conflict's beginning.
+            </span>
+            <span class="history-floppy-hint">Click to turn over · 1 / 2</span>
+          </span>
+        </span>
+        <span class="history-floppy-face history-floppy-back" aria-hidden="true">
+          <span class="history-floppy-shutter" aria-hidden="true"></span>
+          <span class="history-floppy-label">
+            <span class="history-floppy-title" role="heading" aria-level="3">The conflict and this archive</span>
+            <span class="history-floppy-copy" role="paragraph">
+              From 1960 to 1996, the army, backed by the United States, waged a counterinsurgency campaign against
+              guerrilla groups and Indigenous communities. State forces committed massacres and forced
+              disappearances. This archive draws on REMHI testimony, the CEH report, and Inter-American Court
+              judgments, noting sources and discrepancies.
+            </span>
+            <span class="history-floppy-hint">Click to return · 2 / 2</span>
+          </span>
+        </span>
+      </span>
+    </button>
+  </section>
 
   <section id="gallery" class="gallery">
     <main>
@@ -57,7 +95,6 @@
     </form>
 
     <header class="case-head">
-      <p id="p-code" class="code"></p>
       <p id="p-type" class="file-kind"></p>
       <h2 id="p-title"></h2>
       <p id="p-where" class="where"></p>
@@ -168,33 +205,41 @@
         </aside>
       </div>
     </section>
-
-    <footer class="methods">
-      <h3>Methods</h3>
-      <p>
-        Case files draw on the
-        <a href="https://remhi.org.gt/bd/buscar_masacre.php" target="_blank" rel="noopener">REMHI database</a>
-        (ODHAG, 1998), the
-        <a href="https://ciidhguatemala.org/memoria-historica-2/" target="_blank" rel="noopener">CEH report</a>
-        (1999) and
-        <a href="https://www.corteidh.or.cr/" target="_blank" rel="noopener">Inter-American Court</a>
-        judgments. Each file names the source of its figures and notes where sources disagree. Opacity is computed
-        from the time since a file was last attended to. It never falls below 15%.
-      </p>
-      <p>
-        Map data: Massacre totals use the CEH's department-level figures in
-        <a href="https://plazapublica.com.gt/sites/default/files/tomo_5_conclusiones_y_recomendaciones.pdf"
-          target="_blank" rel="noopener">Guatemala: Memory of Silence, Volume 5: Conclusions and Recommendations
-          (PDF)</a>.
-        Disappearance totals use the department counts entered from the database; case records are available in the
-        <a href="https://ciidhguatemala.org/tablero-desaparecidos-cai/" target="_blank" rel="noopener">CiiDH
-          dashboard</a>.
-        Department boundaries are from
-        <a href="https://www.geoboundaries.org/countryDownloads?q=Guatemala&amp;version=nightly&amp;level=ADM1"
-          target="_blank" rel="noopener">geoBoundaries</a> (simplified).
-      </p>
-    </footer>
   </div>
+
+  <section class="epigraph-section">
+    <blockquote class="epigraph">
+      <p class="es" lang="es">Un pueblo que olvida su historia está condenado a repetirla</p>
+      <p class="en" lang="en">Those who cannot remember the past are condemned to repeat it</p>
+      <footer class="attrib">George Santayana</footer>
+    </blockquote>
+  </section>
+
+  <footer class="methods">
+    <h3>Methods</h3>
+    <p>
+      Case files draw on the
+      <a href="https://remhi.org.gt/bd/buscar_masacre.php" target="_blank" rel="noopener">REMHI database</a>
+      (ODHAG, 1998), the
+      <a href="https://ciidhguatemala.org/memoria-historica-2/" target="_blank" rel="noopener">CEH report</a>
+      (1999) and
+      <a href="https://www.corteidh.or.cr/" target="_blank" rel="noopener">Inter-American Court</a>
+      judgments. Each file names the source of its figures and notes where sources disagree. Opacity is computed
+      from the time since a file was last attended to. It never falls below 15%.
+    </p>
+    <p>
+      Map data: Massacre totals use the CEH's department-level figures in
+      <a href="https://plazapublica.com.gt/sites/default/files/tomo_5_conclusiones_y_recomendaciones.pdf"
+        target="_blank" rel="noopener">Guatemala: Memory of Silence, Volume 5: Conclusions and Recommendations
+        (PDF)</a>.
+      Disappearance totals use the department counts entered from the database; case records are available in the
+      <a href="https://ciidhguatemala.org/tablero-desaparecidos-cai/" target="_blank" rel="noopener">CiiDH
+        dashboard</a>.
+      Department boundaries are from
+      <a href="https://www.geoboundaries.org/countryDownloads?q=Guatemala&amp;version=nightly&amp;level=ADM1"
+        target="_blank" rel="noopener">geoBoundaries</a> (simplified).
+    </p>
+  </footer>
 
   <script src="/socket.io/socket.io.js"></script>
   <script src="/app.js"></script>

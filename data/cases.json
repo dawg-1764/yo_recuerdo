@@ -2285,7 +2285,7 @@
         },
         "victims": {
             "total": 50,
-            "named": 10,
+            "named": 36,
             "unnamed": null,
             "basis": "names on the memorial plaque"
         },
@@ -2296,19 +2296,19 @@
                 "via": "Memorial para la Concordia"
             },
             {
-                "label": "Adrian Yaqui Yos",
+                "label": "Adrián Yaqui Yos",
                 "remhiName": null,
-                "via": "Memorial para la Concordia"
+                "via": "CEH"
             },
             {
-                "label": "Alberto Ajú Sicajá",
+                "label": "Alberto Aju Sicajan",
                 "remhiName": null,
-                "via": "Memorial para la Concordia"
+                "via": "CEH"
             },
             {
-                "label": "Alberto Cocón",
+                "label": "Alberto Cocon Chuc",
                 "remhiName": null,
-                "via": "Memorial para la Concordia"
+                "via": "CEH"
             },
             {
                 "label": "Alberto Tzuquen",
@@ -2316,50 +2316,180 @@
                 "via": "Memorial para la Concordia"
             },
             {
-                "label": "Alejandro Coy",
+                "label": "Alejandro Coy Suquen",
                 "remhiName": null,
-                "via": "Memorial para la Concordia"
+                "via": "CEH"
             },
             {
-                "label": "Balvino Chuc Ajú",
+                "label": "Balbino Chuc Aju",
                 "remhiName": null,
-                "via": "Memorial para la Concordia"
+                "via": "CEH"
             },
             {
-                "label": "Bernardo Xinico",
+                "label": "Basilio Ejcalon Yaqui",
                 "remhiName": null,
-                "via": "Memorial para la Concordia"
+                "via": "CEH"
             },
             {
-                "label": "Daniel Cocón Xinico",
+                "label": "Bernardo Xinico Saquec",
                 "remhiName": null,
-                "via": "Memorial para la Concordia"
+                "via": "CEH"
             },
             {
-                "label": "Daniel Yaqui",
+                "label": "Carlos Enrique Aju Cumes",
                 "remhiName": null,
-                "via": "Memorial para la Concordia"
+                "via": "CEH"
+            },
+            {
+                "label": "Daniel Cocon Xinico",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Daniel Yaqui Yos",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Domingo Tum Teleguario",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Domingo Yaqui Cuy",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Flavio Xinico Xinico",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Francisco Aju Teleguario",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Francisco Chonay Batzibal",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Herlinda Xinico",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Hilario Coyote Xinico",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Inocente Xinico Yos",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Joaquín Aju Sicajan",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Joaquín Tum",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "José Tereso Tum",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Manuel de Jesús Batz Ejcalon",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Marcelo Tum Teleguario",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Margarito Coy González",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Martín Xinico Muxtay",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Nicolás Bajan Tum",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Nicolás Chonay Mercar",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Olivio Jochola Xinico",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Pedro Marcelino Yaqui Yos",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Ricardo Aju Sicajan",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Sabino Aju Sipac",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Teodoro Xinico Coy",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Ventura Xinico Muxtay",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Víctor Xinico Ajpop",
+                "remhiName": null,
+                "via": "CEH"
             }
         ],
-        "summary": "The army and civil patrols killed residents of Chipiacul, a Kaqchikel village in Patzún, in two massacres in 1982, on 25 April and 28 July. A plaque in the village hall lists fifty people killed in the two massacres.",
+        "summary": "On the night of 25 April 1982 about thirty soldiers in civilian clothes came to Chipiacul from Patzún. They killed several local members of the PGT and then fired on the civil patrol members gathered in the village hall, killing thirteen and burning the bodies. Twenty people died that night. On 28 July 1982 soldiers surrounded the village at dawn and summoned everyone to the hall, where a captured guerrilla woman was forced to point out men. Fourteen detainees were tortured behind the village oratory and taken to Xejolón, where they were killed. Fifteen men died that day.",
         "source": {
-            "name": "Memorial para la Concordia",
-            "ref": "Placa en Aldea Chipiacul, Patzún",
-            "url": "https://mapeo.memorialparalaconcordia.org/article.php?id=115",
-            "retrievedAt": "2026-11-29"
+            "name": "CEH",
+            "ref": "Guatemala: Memoria del Silencio, illustrative case 19 (Masacres en la Aldea Chipiacul)",
+            "url": "https://www.plazapublica.com.gt/sites/default/files/tomo_6_y_7_anexo_i_casos_ilustrativos_1.pdf#page=65",
+            "retrievedAt": "2026-12-08"
         },
         "notes": [
-            "Total: The memorial plaque lists fifty names for the two massacres, on 25 April and 28 July 1982. The date shown is that of the first.",
-            "Names: Ten of the fifty names on the plaque, in alphabetical order, as published by the Memorial para la Concordia.",
-            "Responsibility: The memorial attributes both massacres to the army and the civil patrols."
+            "Total: The memorial plaque in the village hall lists fifty names for the two massacres. The CEH establishes 35 deaths, 20 on 25 April and 15 on 28 July, and the difference is not explained. The date shown is that of the first massacre.",
+            "Names: The 34 victims the CEH lists by name, plus two names that appear only on the plaque. A woman captured on 28 July and tortured, who survived, is not listed. Spelling follows each source.",
+            "Responsibility: The CEH concludes that the army carried out both massacres. The memorial attributes them to the army and the civil patrols."
         ],
         "research": {
-            "context": "Chipiacul is a village of Kaqchikel smallholders about 14 kilometres west of Patzún town. After the 1976 earthquake peasant organisations grew quickly in the municipality, and in 1979 the first members of the guerrilla groups EGP and PGT arrived. In early 1982 the army set up a detachment in Patzún and organised civil patrols. During 1982 more than ten men disappeared from Chipiacul.",
-            "aftermath": "The plaque in the village hall reads, in Spanish, “For all the victims of the internal armed conflict of the village of Chipiacul, Patzún, Chimaltenango.”",
+            "context": "Chipiacul is a village of Kaqchikel smallholders about 14 kilometres west of Patzún town. After the 1976 earthquake peasant organisations grew quickly in the municipality, and in 1979 the first members of the guerrilla groups EGP and PGT arrived. In early 1982 the army set up a detachment in Patzún and organised civil patrols. During 1982 more than ten men disappeared from Chipiacul. The CEH notes that killing members of the civil patrols, the army's own support base, had a particular impact on the village.",
+            "aftermath": "The morning after the first massacre soldiers returned in uniform and kept the villagers in the hall all day, with the bodies still there, warning them not to support the guerrilla. The dead were buried hurriedly in the local cemetery. After the second massacre the bodies were buried in Xejolón, moved to a wood near Cojobal and later found partly eaten by animals. Families filed complaints within days, but there was no real judicial investigation. The Archdiocese's human rights office exhumed eleven sets of remains in May 1998, and they were reburied on 22 August 1998. A plaque in the village hall reads, in Spanish, “For all the victims of the internal armed conflict of the village of Chipiacul, Patzún, Chimaltenango.”",
             "references": [
                 {
-                    "label": "CEH, Guatemala: Memoria del Silencio, illustrative case 19 (Chipiacul)",
-                    "url": "https://www.plazapublica.com.gt/sites/default/files/tomo_6_y_7_anexo_i_casos_ilustrativos_1.pdf#page=65"
+                    "label": "Memorial para la Concordia: plaque in Aldea Chipiacul",
+                    "url": "https://mapeo.memorialparalaconcordia.org/article.php?id=115"
                 }
             ]
         }
@@ -2369,30 +2499,42 @@
         "code": "M-008",
         "title": "Río Pixcayá",
         "place": {
-            "departamento": null,
-            "municipio": null,
-            "community": "Río Pixcayá"
+            "departamento": "Chimaltenango",
+            "municipio": "San Martín Jilotepeque",
+            "community": "Aldea Estancia de la Virgen (río Pixcayá)"
         },
         "date": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "precision": "unknown"
+            "year": 1982,
+            "month": 3,
+            "day": 18,
+            "precision": "day"
         },
         "victims": {
-            "total": null,
-            "named": null,
-            "unnamed": null
+            "total": 352,
+            "named": 0,
+            "unnamed": null,
+            "basis": "CEH victim list (narrative: between 300 and 400)"
         },
         "names": [],
-        "summary": "Massacre at the Pixcayá river. Details to be completed from the REMHI record.",
+        "summary": "Families displaced from villages in San Martín Jilotepeque had camped along the Pixcayá river after fleeing earlier massacres. At dawn on 18 March 1982 soldiers from the San Martín detachment and from the Escuela Politécnica, many dressed as civilians or in women's traditional clothing, closed in on the camps. Around eight in the morning they opened fire with rifles and grenade launchers, from both banks and from a helicopter, and set the woods alight to drive people out. Testimonies describe rapes and the killing of pregnant women and infants.",
         "source": {
-            "name": "REMHI",
-            "ref": "TODO: record number / tomo page",
-            "url": null,
-            "retrievedAt": null
+            "name": "CEH",
+            "ref": "Guatemala: Memoria del Silencio, illustrative case 50 (Masacre del río Pixcayá)",
+            "url": "https://www.plazapublica.com.gt/sites/default/files/tomo_6_y_7_anexo_i_casos_ilustrativos_1.pdf#page=73",
+            "retrievedAt": "2026-12-08"
         },
-        "notes": "CEH illustrative case no. 50. Fill place, date and count from REMHI/CEH."
+        "notes": [
+            "Total: The CEH's list records 352 victims, all as collective or unidentified. Its narrative gives between 300 and 400, and its conclusion says more than 300. Most victims came from different villages and whole families disappeared with no one to report them, so no exact figure is possible.",
+            "Date: Displaced families began arriving on 8 March. Soldiers were stationed in the village from 14 March, and the attack took place on 18 March.",
+            "Names: None. The CEH lists every victim as collective or unknown.",
+            "Soldiers: The CEH reports that several soldiers also died when troops from the Escuela Politécnica fired on colleagues they mistook for civilians.",
+            "Responsibility: The CEH holds that soldiers of the San Martín Jilotepeque detachment and the Escuela Politécnica carried out the massacre."
+        ],
+        "research": {
+            "context": "The EGP began political work in Chimaltenango in 1976 and grew in San Martín Jilotepeque from mid-1981. After the army launched a large offensive in the area on 18 November 1981, the municipality suffered repeated killings, disappearances and burnings. In March 1982 three massacres took place in villages of Choatalúm, with between 92 and 250 victims, and families fled north and east. Between 1,000 and 1,500 families reached Estancia de la Virgen, which sits on the border with Guatemala department, found no shelter in the village and settled along the river. The Escuela Politécnica, the military academy, is just across the river in San Juan Sacatepéquez.",
+            "aftermath": "After the massacre soldiers took men from the nearby village of San Antonio Las Trojes to the river to bury the dead. The graves were shallow, and two days later a resident saw that dogs had dug up bodies. Villagers were warned not to speak about it. On 30 March two residents went to the capital to report the killings to the US embassy and the government, and about 1,600 displaced people sheltered in Las Trojes in April. Families could not bury their relatives or register their deaths, which left widows unable to remarry and unable to claim inherited land.",
+            "references": []
+        }
     },
     {
         "id": "m-009",
@@ -2483,174 +2625,292 @@
         }
     },
     {
-        "id": "m-011",
-        "code": "M-011",
-        "title": "TODO: pick from REMHI (sort massacres by number of victims)",
-        "place": {
-            "departamento": null,
-            "municipio": null,
-            "community": null
-        },
-        "date": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "precision": "unknown"
-        },
-        "victims": {
-            "total": null,
-            "named": null,
-            "unnamed": null
-        },
-        "names": [],
-        "summary": "TODO: one or two factual sentences in your own words",
-        "source": {
-            "name": "REMHI",
-            "ref": "TODO: record number / tomo page",
-            "url": null,
-            "retrievedAt": null
-        },
-        "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
-    },
-    {
-        "id": "m-012",
-        "code": "M-012",
-        "title": "TODO: pick from REMHI (sort massacres by number of victims)",
-        "place": {
-            "departamento": null,
-            "municipio": null,
-            "community": null
-        },
-        "date": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "precision": "unknown"
-        },
-        "victims": {
-            "total": null,
-            "named": null,
-            "unnamed": null
-        },
-        "names": [],
-        "summary": "TODO: one or two factual sentences in your own words",
-        "source": {
-            "name": "REMHI",
-            "ref": "TODO: record number / tomo page",
-            "url": null,
-            "retrievedAt": null
-        },
-        "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
-    },
-    {
         "id": "m-013",
         "code": "M-013",
-        "title": "TODO: pick from REMHI (sort massacres by number of victims)",
+        "title": "El Aguacate",
         "place": {
-            "departamento": null,
-            "municipio": null,
-            "community": null
+            "departamento": "Chimaltenango",
+            "municipio": "San Andrés Itzapa",
+            "community": "Aldea El Aguacate"
         },
         "date": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "precision": "unknown"
+            "year": 1988,
+            "month": 11,
+            "day": 24,
+            "precision": "day"
         },
         "victims": {
-            "total": null,
-            "named": null,
-            "unnamed": null
+            "total": 22,
+            "named": 22,
+            "unnamed": null,
+            "basis": "CEH finding"
         },
-        "names": [],
-        "summary": "TODO: one or two factual sentences in your own words",
+        "names": [
+            {
+                "label": "Antonio Olivares Bancés",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Carlos Humberto Guerra Callejas",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Cristóbal Chuy Pixtun",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Factor Callejas Guerra",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Francisco Román Callejas Guerra",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Horacio Tajtaj Callejas",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Isidro Guerra Castellanos",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Jaime Callejas Tobar",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "José Gabriel Salvajan Gómez",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "José Leonel Callejas Ajpuac",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "José Luis Callejas Meléndez",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Juan Oswaldo Salazar Callejas",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Julio Gerardo Callejas Guerra",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Luis Callejas Tobar",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Luis Haroldo Callejas Tobar",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Manuel Nieves Tajtaj Coyan",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Nicolás Chiquibal Petzey",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Oscar Rolando Callejas Tobar",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Pedro Guerra Marroquín",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Rogelio Callejas Guerra",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Romualdo Callejas Guerra",
+                "remhiName": null,
+                "via": "CEH"
+            },
+            {
+                "label": "Rosalio Callejas Guerra",
+                "remhiName": null,
+                "via": "CEH"
+            }
+        ],
+        "summary": "On 22 November 1988 a villager of El Aguacate who served as a military commissioner went out to look for lost cattle and was seized by a patrol of ten ORPA guerrillas camped in the mountains. Two days later villagers searching in three groups ran into the patrol, and the guerrillas took an evangelical minister and nineteen other men prisoner. Fearing that the prisoners, whom they saw as army collaborators, would give away the operation, the patrol leader ordered them executed, along with the patrol's own liaison, whom he suspected of informing. They were strangled one by one and buried in trenches. Twenty-two people died.",
         "source": {
-            "name": "REMHI",
-            "ref": "TODO: record number / tomo page",
-            "url": null,
-            "retrievedAt": null
+            "name": "CEH",
+            "ref": "Guatemala: Memoria del Silencio, illustrative case 86 (Masacre de El Aguacate, cometida por la ORPA)",
+            "url": "https://www.plazapublica.com.gt/sites/default/files/tomo_6_y_7_anexo_i_casos_ilustrativos_1.pdf#page=81",
+            "retrievedAt": "2026-12-08"
         },
-        "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
-    },
-    {
-        "id": "m-014",
-        "code": "M-014",
-        "title": "TODO: pick from REMHI (sort massacres by number of victims)",
-        "place": {
-            "departamento": null,
-            "municipio": null,
-            "community": null
-        },
-        "date": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "precision": "unknown"
-        },
-        "victims": {
-            "total": null,
-            "named": null,
-            "unnamed": null
-        },
-        "names": [],
-        "summary": "TODO: one or two factual sentences in your own words",
-        "source": {
-            "name": "REMHI",
-            "ref": "TODO: record number / tomo page",
-            "url": null,
-            "retrievedAt": null
-        },
-        "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
-    },
-    {
-        "id": "m-015",
-        "code": "M-015",
-        "title": "TODO: pick from REMHI (sort massacres by number of victims)",
-        "place": {
-            "departamento": null,
-            "municipio": null,
-            "community": null
-        },
-        "date": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "precision": "unknown"
-        },
-        "victims": {
-            "total": null,
-            "named": null,
-            "unnamed": null
-        },
-        "names": [],
-        "summary": "TODO: one or two factual sentences in your own words",
-        "source": {
-            "name": "REMHI",
-            "ref": "TODO: record number / tomo page",
-            "url": null,
-            "retrievedAt": null
-        },
-        "notes": "Empty slot. Choose from REMHI's massacre search and fill from the record."
+        "notes": [
+            "Total: The CEH concludes that 22 people died: 21 villagers and one ORPA member.",
+            "Date: The CEH dates the executions to 24 November 1988, when ORPA says they happened. The first villager had been taken two days earlier, and some press accounts date the massacre to 22 November.",
+            "Names: The CEH's list of 22 names. It does not say which of them is the ORPA member, whose body was buried unidentified. Spelling follows the CEH.",
+            "Responsibility: The CEH attributes the killings to a patrol of ORPA's Javier Tambriz front. Former members of ORPA's national leadership accepted responsibility before the CEH and called it the gravest mistake the organisation made in the war. At the time the URNG first described the killings as acts of war and then denied ORPA's involvement."
+        ],
+        "research": {
+            "context": "El Aguacate lies in the mountains about four kilometres from San Andrés Itzapa. In 1988 the army controlled the area and had a military zone five kilometres away. The villagers generally sympathised with the army, and some were or had been military commissioners. The ORPA's Javier Tambriz front planned to take the Acatenango and Fuego volcanoes and possibly San Andrés Itzapa itself. From mid-1988 it kept a patrol of ten fighters in the area to prepare supplies and contacts in secrecy.",
+            "aftermath": "Soldiers searching the area found the first villager's body on 25 November and four graves two days later. The 21 bodies were taken to the military zone, and relatives identified 20 of them. The forensic doctor gave strangulation as the cause of death. A man prosecuted for the killings was acquitted in 1989, and the appeals court confirmed it in 1990. The human rights ombudsman found that the victims' right to life had been violated but could not name those responsible, and in 1991 the Inter-American Commission closed its case against the state. The CEH counted it as an arbitrary execution by the guerrilla.",
+            "references": []
+        }
     },
     {
         "id": "image-001",
         "code": "I-001",
         "type": "image",
-        "title": "Untitled image 1",
-        "media": {}
+        "title": "Faces on the posters",
+        "media": {
+            "src": "/images/image1.jpeg",
+            "alt": "A crowd holds posters with portraits and handwritten Spanish messages.",
+            "caption": "Posters show photographs and messages asking about people who were taken away."
+        },
+        "source": {
+            "name": "CIPDH",
+            "ref": "Archivo Histórico del Grupo de Apoyo Mutuo",
+            "url": "https://www.cipdh.gob.ar/memorias-situadas/lugar-de-memoria/archivo-historico-del-grupo-de-apoyo-mutuo/",
+            "retrievedAt": "2026-12-08"
+        }
     },
     {
         "id": "image-002",
         "code": "I-002",
         "type": "image",
-        "title": "Untitled image 2",
-        "media": {}
+        "title": "The burning Spanish Embassy",
+        "media": {
+            "src": "/images/image2.webp",
+            "alt": "A black-and-white photograph of the Spanish Embassy after the security forces' attack.",
+            "caption": "The Spanish Embassy burns after an attack by security forces. Flames spread across the mission's second floor, where 39 people, including activists and hostages, were crowded into a room and burned to death. (Photo: Prensa Libre Archive)"
+        },
+        "source": {
+            "name": "Prensa Libre",
+            "ref": "Las imágenes que marcaron el conflicto armado interno y la firma de paz en Guatemala",
+            "url": "https://www.prensalibre.com/fotogalerias/politica/las-imagenes-que-marcaron-el-conflicto-armado-interno-y-la-firma-de-paz-en-guatemala/",
+            "retrievedAt": "2026-12-08"
+        }
     },
     {
         "id": "image-003",
         "code": "I-003",
         "type": "image",
-        "title": "Untitled image 3",
-        "media": {}
+        "title": "The Chamber of Industry bombing",
+        "media": {
+            "src": "/images/image3.webp",
+            "alt": "A damaged street and building after the bombing of the Chamber of Industry in Zone 4.",
+            "caption": "Unknown assailants bombed the Chamber of Industry building in Zone 4. Part of the vehicle carrying the bomb can be seen on the terrace of the Reforma cinema; the blast threw it at least 50 meters. A general view shows the damaged building after the attack in the 1980s. (Photo: Prensa Libre Archive)"
+        },
+        "source": {
+            "name": "Prensa Libre",
+            "ref": "Las imágenes que marcaron el conflicto armado interno y la firma de paz en Guatemala",
+            "url": "https://www.prensalibre.com/fotogalerias/politica/las-imagenes-que-marcaron-el-conflicto-armado-interno-y-la-firma-de-paz-en-guatemala/",
+            "retrievedAt": "2026-12-08"
+        }
+    },
+    {
+        "id": "image-004",
+        "code": "I-004",
+        "type": "image",
+        "title": "Conflict-era exhumations",
+        "media": {
+            "src": "/images/image4.webp",
+            "alt": "People carry a coffin during an exhumation at a site affected by the armed conflict.",
+            "caption": "Exhumations at sites affected by the armed conflict reveal the remains of victims executed by guerrilla and army troops. (Photo: Carlos Sebastián, Prensa Libre)"
+        },
+        "source": {
+            "name": "Prensa Libre",
+            "ref": "Las imágenes que marcaron el conflicto armado interno y la firma de paz en Guatemala",
+            "url": "https://www.prensalibre.com/fotogalerias/politica/las-imagenes-que-marcaron-el-conflicto-armado-interno-y-la-firma-de-paz-en-guatemala/",
+            "retrievedAt": "2026-12-08"
+        }
+    },
+    {
+        "id": "image-005",
+        "code": "I-005",
+        "type": "image",
+        "title": "March with a portrait",
+        "date": {
+            "year": 2026,
+            "month": 2,
+            "day": 25,
+            "precision": "day"
+        },
+        "media": {
+            "src": "/images/image5.jpg",
+            "alt": "A woman holds a framed portrait and flowers as a crowd walks along a city street.",
+            "caption": "Participants carry flowers and photographs during the Day of the Victims of the Armed Conflict commemoration on February 25, 2026. (Photo: Edwin Bercián)"
+        },
+        "source": {
+            "name": "No-Ficción",
+            "ref": "En memoria de las víctimas del conflicto armado",
+            "url": "https://no-ficcion.com/en-memoria-de-las-victimas-del-conflicto-armado/",
+            "retrievedAt": "2026-12-08"
+        }
+    },
+    {
+        "id": "image-006",
+        "code": "I-006",
+        "type": "image",
+        "title": "Portraits displayed at the commemoration",
+        "date": {
+            "year": 2026,
+            "month": 2,
+            "day": 25,
+            "precision": "day"
+        },
+        "media": {
+            "src": "/images/image6.jpg",
+            "alt": "Photographs of victims hang on a line above people gathered beneath a canopy.",
+            "caption": "Photographs of victims are displayed during the Day of the Victims of the Armed Conflict commemoration on February 25, 2026. (Photo: Edwin Bercián)"
+        },
+        "source": {
+            "name": "No-Ficción",
+            "ref": "En memoria de las víctimas del conflicto armado",
+            "url": "https://no-ficcion.com/en-memoria-de-las-victimas-del-conflicto-armado/",
+            "retrievedAt": "2026-12-08"
+        }
+    },
+    {
+        "id": "image-007",
+        "code": "I-007",
+        "type": "image",
+        "title": "March in memory of victims",
+        "date": {
+            "year": 2026,
+            "month": 2,
+            "day": 25,
+            "precision": "day"
+        },
+        "media": {
+            "src": "/images/image7.jpg",
+            "alt": "A crowd marches through a city street carrying flowers, crosses, and framed portraits.",
+            "caption": "People march in memory of victims of the armed conflict on February 25, 2026. (Photo: Edwin Bercián)"
+        },
+        "source": {
+            "name": "No-Ficción",
+            "ref": "En memoria de las víctimas del conflicto armado",
+            "url": "https://no-ficcion.com/en-memoria-de-las-victimas-del-conflicto-armado/",
+            "retrievedAt": "2026-12-08"
+        }
     }
 ]
